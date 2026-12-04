@@ -1,6 +1,9 @@
 using System;
 using TMPro;
 using UnityEngine;
+using CoordinateSharp;
+using CoordinateSharp.Magnetic;
+using UnityEditor.ShaderGraph.Internal;
 
 public class KPSelector : MonoBehaviour
 {
@@ -9,6 +12,9 @@ public class KPSelector : MonoBehaviour
     private SphereCollider sphereCollider;
     [SerializeField]
     private TextMeshProUGUI KPText;
+
+    private Vector2 magneticNorth = new Vector2(85.7f, 138.6f);
+    private DateTime date = new DateTime(2026, 12, 4);
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -21,11 +27,11 @@ public class KPSelector : MonoBehaviour
         
     }
 
-    public float LatFromVector3(Vector3 position, float sphereRadius)
+    public Vector2 LatFromVector3(Vector3 position, float sphereRadius)
     {
         float lat = (float)Math.Acos(position.y / sphereRadius) - (Mathf.Deg2Rad*90); //theta
-        //float mappedLat = map(0f, 3.15f, 180f, -180f, lat);
-        return Mathf.Rad2Deg*lat*-1f;
+        float lon = (float)Math.Atan(position.x / position.z) - (Mathf.Deg2Rad * 8); //phi
+        return new Vector2(Mathf.Rad2Deg*lat*-1f, (Mathf.Rad2Deg * lon));
     }
 
     private void OnMouseDown()
@@ -36,43 +42,52 @@ public class KPSelector : MonoBehaviour
 
         if (Physics.Raycast(ray, out hit))
         {
-            //Debug.Log(hit.point);
 
-            float lat = LatFromVector3(hit.point, sphereCollider.radius);
-            int KPvalue;
-            if(lat > minLatitude + 33)
+            float lat = LatFromVector3(hit.point, sphereCollider.radius).x;
+            
+            Coordinate c = new Coordinate(LatFromVector3(hit.point, sphereCollider.radius).x , LatFromVector3(hit.point, sphereCollider.radius).y,date);
+            Magnetic m = c.GetMagnetic(DataModel.WMM2025);
+            float magneticLat = (float)(Math.Atan(Math.Tan(m.MagneticFieldElements.Inclination*Mathf.Deg2Rad) / 2)*Mathf.Rad2Deg)-1.8f;
+            magneticLat = Mathf.Abs(magneticLat);
+
+            float KPvalue;
+            if(magneticLat > maxLatitude)
+            {
+                KPvalue = 0;
+            }
+            else if (magneticLat > minLatitude + 24)
             {
                 KPvalue = 1;
             }
-            else if (lat > minLatitude + 30)
+            else if (magneticLat > minLatitude + 21)
             {
-                KPvalue= 2;
+                KPvalue = 2;
             }
-            else if (lat > minLatitude + 27)
+            else if (magneticLat > minLatitude + 18)
             {
                 KPvalue = 3;
             }
-            else if (lat > minLatitude + 24)
+            else if (magneticLat > minLatitude + 15)
             {
                 KPvalue = 4;
             }
-            else if (lat > minLatitude + 20)
+            else if (magneticLat > minLatitude + 12)    
             {
                 KPvalue = 5;
             }
-            else if (lat > minLatitude + 15)
+            else if (magneticLat > minLatitude + 19)
             {
                 KPvalue = 6;
             }
-            else if (lat > minLatitude + 10)
+            else if (magneticLat > minLatitude + 6)
             {
                 KPvalue = 7;
             }
-            else if (lat > minLatitude + 5)
+            else if (magneticLat > minLatitude + 3)
             {
                 KPvalue = 8;
             }
-            else if (lat > minLatitude)
+            else if (magneticLat > minLatitude)
             {
                 KPvalue = 9;
             }
@@ -80,9 +95,10 @@ public class KPSelector : MonoBehaviour
             {
                 KPvalue = 0;
             }
-            Debug.Log(lat);
+            Debug.Log(c);
+            Debug.Log(magneticLat);
 
-            KPText.text = (KPvalue > 0 ? "KP Required: " + KPvalue: "Aurora can't be seen");        
+            KPText.text = (KPvalue > 0 ? "KP Required: " + KPvalue: "Aurora unlikely to be seen");        
        
 
 
