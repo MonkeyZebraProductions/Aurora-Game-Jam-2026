@@ -3,7 +3,6 @@ using TMPro;
 using UnityEngine;
 using CoordinateSharp;
 using CoordinateSharp.Magnetic;
-using UnityEditor.ShaderGraph.Internal;
 
 public class KPSelector : MonoBehaviour
 {

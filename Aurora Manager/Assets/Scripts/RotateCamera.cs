@@ -23,6 +23,6 @@ public class RotateCamera : MonoBehaviour
         lookAction = playerInput.actions["Look"];
         Vector2 lookDelta = lookAction.ReadValue<Vector2>();
         Debug.Log(lookDelta);
-        pivot.Rotate(new Vector3(lookDelta.y, lookDelta.x, 0));
+        pivot.Rotate(new Vector3(0, -lookDelta.x / 5f, 0));
     }
 }
