@@ -6,8 +6,10 @@ using CoordinateSharp.Magnetic;
 
 public class KPSelector : MonoBehaviour
 {
-    public float minLatitude = 40;
-    public float maxLatitude = 70;
+    public float minNorthLatitude = 40;
+    public float maxNorthLatitude = 70;
+    public float minSouthLatitude = 40;
+    public float maxSouthLatitude = 70;
     private SphereCollider sphereCollider;
     [SerializeField]
     private TextMeshProUGUI KPText;
@@ -18,12 +20,6 @@ public class KPSelector : MonoBehaviour
     void Start()
     {
         sphereCollider = GetComponent<SphereCollider>();
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
     }
 
     public Vector2 LatFromVector3(Vector3 position, float sphereRadius)
@@ -47,48 +43,55 @@ public class KPSelector : MonoBehaviour
             Coordinate c = new Coordinate(LatFromVector3(hit.point, sphereCollider.radius).x , LatFromVector3(hit.point, sphereCollider.radius).y,date);
             Magnetic m = c.GetMagnetic(DataModel.WMM2025);
             float magneticLat = (float)(Math.Atan(Math.Tan(m.MagneticFieldElements.Inclination*Mathf.Deg2Rad) / 2)*Mathf.Rad2Deg)-1.8f;
-            magneticLat = Mathf.Abs(magneticLat);
+            //magneticLat = Mathf.Abs(magneticLat);
 
-            float KPvalue;
-            if(magneticLat > maxLatitude)
+            int KPvalue;
+            if(magneticLat > 0)
             {
-                KPvalue = 0;
-            }
-            else if (magneticLat > minLatitude + 24)
-            {
-                KPvalue = 1;
-            }
-            else if (magneticLat > minLatitude + 21)
-            {
-                KPvalue = 2;
-            }
-            else if (magneticLat > minLatitude + 18)
-            {
-                KPvalue = 3;
-            }
-            else if (magneticLat > minLatitude + 15)
-            {
-                KPvalue = 4;
-            }
-            else if (magneticLat > minLatitude + 12)    
-            {
-                KPvalue = 5;
-            }
-            else if (magneticLat > minLatitude + 19)
-            {
-                KPvalue = 6;
-            }
-            else if (magneticLat > minLatitude + 6)
-            {
-                KPvalue = 7;
-            }
-            else if (magneticLat > minLatitude + 3)
-            {
-                KPvalue = 8;
-            }
-            else if (magneticLat > minLatitude)
-            {
-                KPvalue = 9;
+                if(magneticLat > maxNorthLatitude)
+                {
+                    KPvalue = 0;
+                }
+                else if (magneticLat > minNorthLatitude + 24)
+                {
+                    KPvalue = 1;
+                }
+                else if (magneticLat > minNorthLatitude + 21)
+                {
+                    KPvalue = 2;
+                }
+                else if (magneticLat > minNorthLatitude + 18)
+                {
+                    KPvalue = 3;
+                }
+                else if (magneticLat > minNorthLatitude + 15)
+                {
+                    KPvalue = 4;
+                }
+                else if (magneticLat > minNorthLatitude + 12)    
+                {
+                    KPvalue = 5;
+                }
+                else if (magneticLat > minNorthLatitude + 19)
+                {
+                    KPvalue = 6;
+                }
+                else if (magneticLat > minNorthLatitude + 6)
+                {
+                    KPvalue = 7;
+                }
+                else if (magneticLat > minNorthLatitude + 3)
+                {
+                    KPvalue = 8;
+                }
+                else if (magneticLat > minNorthLatitude)
+                {
+                    KPvalue = 9;
+                }
+                else
+                {
+                    KPvalue = 0;
+                }
             }
             else
             {
@@ -102,16 +105,6 @@ public class KPSelector : MonoBehaviour
 
 
         }
-    }
-
-    public float map(float OldMin, float OldMax, float NewMin, float NewMax, float OldValue)
-    {
-
-        float OldRange = (OldMax - OldMin);
-        float NewRange = (NewMax - NewMin);
-        float NewValue = (((OldValue - OldMin) * NewRange) / OldRange) + NewMin;
-
-        return (NewValue);
     }
 
 

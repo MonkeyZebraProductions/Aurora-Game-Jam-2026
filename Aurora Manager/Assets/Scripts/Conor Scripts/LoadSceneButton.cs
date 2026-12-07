@@ -1,0 +1,24 @@
+using TMPro;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+public class LoadSceneButton : MonoBehaviour
+{
+    [SerializeField]
+    private int SceneIndex = 0;
+    private Button button;
+    //private TextMeshProUGUI buttonText;
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        button = GetComponent<Button>();
+        button.onClick.AddListener(LoadScene);
+    }
+
+    void LoadScene()
+    {
+        SceneManager.LoadScene(SceneIndex);
+    }
+
+}
