@@ -1,0 +1,496 @@
+fileFormatVersion: 2
+guid: 85fff0fd4f1931f41a118b6c8254e0ae
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Alloy / smoked violet
+    second: {fileID: 2100000, guid: 1e8a1e455cec0dc4a8e6e6f0f09d6227, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Alloy _ smoked violet
+    second: {fileID: 2100000, guid: 1e8a1e455cec0dc4a8e6e6f0f09d6227, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Brushed alloy / silver violet
+    second: {fileID: 2100000, guid: 6413bd8f240bffa4783157baa325376b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Brushed alloy _ silver violet
+    second: {fileID: 2100000, guid: 6413bd8f240bffa4783157baa325376b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Calendar monitor / enamel stencil
+    second: {fileID: 2100000, guid: 6be6017523eed6843a03f08fc0eb534e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Calendar monitor / idle glass
+    second: {fileID: 2100000, guid: cf911b0bf8b2a9d449c94c134a1fcc77, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Calendar monitor _ enamel stencil
+    second: {fileID: 2100000, guid: 6be6017523eed6843a03f08fc0eb534e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Calendar monitor _ idle glass
+    second: {fileID: 2100000, guid: cf911b0bf8b2a9d449c94c134a1fcc77, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Deck / graphite violet
+    second: {fileID: 2100000, guid: 57a4841cfca399143a31cf99b9901c33, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Deck _ graphite violet
+    second: {fileID: 2100000, guid: 57a4841cfca399143a31cf99b9901c33, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Desk / satin heather enamel
+    second: {fileID: 2100000, guid: decd1eece7a66764f9f6b7b2be492779, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Desk _ satin heather enamel
+    second: {fileID: 2100000, guid: decd1eece7a66764f9f6b7b2be492779, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Enamel / heather
+    second: {fileID: 2100000, guid: c2c634b4928e51444bc303103e572dce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Enamel / orchid mist
+    second: {fileID: 2100000, guid: ff6d607433449a54a9552f6b56a3b694, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Enamel / signal vermilion
+    second: {fileID: 2100000, guid: d92ff889aa0c37946822ec426574bb4a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Enamel / tangerine
+    second: {fileID: 2100000, guid: 45ba7fd64f9d58e42924bce2440cb3fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Enamel / warm blush
+    second: {fileID: 2100000, guid: ac5ca2284e536524483dc83377acad94, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Enamel _ heather
+    second: {fileID: 2100000, guid: c2c634b4928e51444bc303103e572dce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Enamel _ orchid mist
+    second: {fileID: 2100000, guid: ff6d607433449a54a9552f6b56a3b694, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Enamel _ signal vermilion
+    second: {fileID: 2100000, guid: d92ff889aa0c37946822ec426574bb4a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Enamel _ tangerine
+    second: {fileID: 2100000, guid: 45ba7fd64f9d58e42924bce2440cb3fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Enamel _ warm blush
+    second: {fileID: 2100000, guid: ac5ca2284e536524483dc83377acad94, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hull _ dusk violet enamel
+    second: {fileID: 2100000, guid: deed04d1cd61aa64b93745908f273a72, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hull _ mulberry enamel
+    second: {fileID: 2100000, guid: bb490834405ce9f49ba6af5b4e73f226, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hull _ smoke violet enamel
+    second: {fileID: 2100000, guid: d8e3778bd5797e44f8c96ff5c83bd44a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hull | dusk violet enamel
+    second: {fileID: 2100000, guid: deed04d1cd61aa64b93745908f273a72, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hull | mulberry enamel
+    second: {fileID: 2100000, guid: bb490834405ce9f49ba6af5b4e73f226, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Hull | smoke violet enamel
+    second: {fileID: 2100000, guid: d8e3778bd5797e44f8c96ff5c83bd44a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Light / amber opal
+    second: {fileID: 2100000, guid: 44c0d102c834fcc4c8819dbc6b6b6916, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Light / frosted apricot
+    second: {fileID: 2100000, guid: 5108eeffe5266db42a7a68cf3bd0aebc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Light _ amber opal
+    second: {fileID: 2100000, guid: 44c0d102c834fcc4c8819dbc6b6b6916, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Light _ frosted apricot
+    second: {fileID: 2100000, guid: 5108eeffe5266db42a7a68cf3bd0aebc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Main monitor / enamel stencil
+    second: {fileID: 2100000, guid: 684995e6a5b0f854abfcf9bbe1e93d3b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Main monitor / idle glass
+    second: {fileID: 2100000, guid: 10982e3b96316af45a3945923264cd95, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Main monitor _ enamel stencil
+    second: {fileID: 2100000, guid: 684995e6a5b0f854abfcf9bbe1e93d3b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Main monitor _ idle glass
+    second: {fileID: 2100000, guid: 10982e3b96316af45a3945923264cd95, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Mug \u2022 apricot glazed stoneware"
+    second: {fileID: 2100000, guid: 7b7726f6704690043afe3e7b8e6a2cfb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Mug \u2022 dark coffee"
+    second: {fileID: 2100000, guid: 2ca7b8913ddfd754c887ded1dcaac9c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Mug \u2022 periwinkle transfer"
+    second: {fileID: 2100000, guid: a6591e9e8f1c66648a4c034f26b6cb34, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Mug \u2022 reflected meniscus"
+    second: {fileID: 2100000, guid: b8980024f9a114b4fa05ccb46dd493d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Mug \u2022 ultramarine transfer"
+    second: {fileID: 2100000, guid: 0d51a69b82446ff4fb1a01a7393f4683, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pipes _ lilac insulation
+    second: {fileID: 2100000, guid: 96ffc0d2b9c7c7f42a5494552e21e4fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pipes _ oxidised couplings
+    second: {fileID: 2100000, guid: 88730e514ccfb0f4d8cfa6d8887e5cb8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pipes _ pearl lilac polymer
+    second: {fileID: 2100000, guid: 9476cb543d297d84bad7036407ea0756, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pipes | lilac insulation
+    second: {fileID: 2100000, guid: 96ffc0d2b9c7c7f42a5494552e21e4fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pipes | oxidised couplings
+    second: {fileID: 2100000, guid: 88730e514ccfb0f4d8cfa6d8887e5cb8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pipes | pearl lilac polymer
+    second: {fileID: 2100000, guid: 9476cb543d297d84bad7036407ea0756, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rubber / aubergine
+    second: {fileID: 2100000, guid: e508ea8ee45edb444909abeb580d5183, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rubber / midnight blue
+    second: {fileID: 2100000, guid: 8287de25006a87347974fc1f36b8a1c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rubber _ aubergine
+    second: {fileID: 2100000, guid: e508ea8ee45edb444909abeb580d5183, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rubber _ midnight blue
+    second: {fileID: 2100000, guid: 8287de25006a87347974fc1f36b8a1c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stationery / butter yellow paper
+    second: {fileID: 2100000, guid: cdacabcd7ad695243bb98b04a1e7706e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stationery / warm ivory tape
+    second: {fileID: 2100000, guid: 1f920bc9c7a8c944b8574897741d8675, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stationery _ butter yellow paper
+    second: {fileID: 2100000, guid: cdacabcd7ad695243bb98b04a1e7706e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stationery _ warm ivory tape
+    second: {fileID: 2100000, guid: 1f920bc9c7a8c944b8574897741d8675, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stepper / apricot satinglass
+    second: {fileID: 2100000, guid: fd27d0c1b436d324fb4e5b780f699175, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stepper _ apricot satinglass
+    second: {fileID: 2100000, guid: fd27d0c1b436d324fb4e5b780f699175, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Stylus \u2022 polar blue lacquer"
+    second: {fileID: 2100000, guid: daa84c29a64220b4d93f7fba09c3f86a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows _ blue edge tint
+    second: {fileID: 2100000, guid: 94b89cfae5865fc4b88bf74dc554d7f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows _ blush enamel
+    second: {fileID: 2100000, guid: af77d74f8171c6e48b4ca88d507d1a8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows _ distant blue starlight
+    second: {fileID: 2100000, guid: ffe76328235ff8a47b2c720efc4a2ce2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows _ distant starlight
+    second: {fileID: 2100000, guid: 3296c8a5057c2cc4aa9d000b5704d243, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows _ dusty rose anodised rim
+    second: {fileID: 2100000, guid: 0e9c8d11515c89247a4bb920bc91aa12, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows _ glacial blue edge tint
+    second: {fileID: 2100000, guid: 7e445973c55700e46add5d4038292560, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows _ midnight optical gasket
+    second: {fileID: 2100000, guid: b7177ba923aee4d4ca1d83cadaad78a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows _ oxide gasket
+    second: {fileID: 2100000, guid: 829ab982645e13548a3f89e352f6d631, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows _ polar night glass
+    second: {fileID: 2100000, guid: 24bd637dd9138c64bb519aa3aa28e579, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows | blue edge tint
+    second: {fileID: 2100000, guid: 94b89cfae5865fc4b88bf74dc554d7f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows | blush enamel
+    second: {fileID: 2100000, guid: af77d74f8171c6e48b4ca88d507d1a8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows | distant blue starlight
+    second: {fileID: 2100000, guid: ffe76328235ff8a47b2c720efc4a2ce2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows | distant starlight
+    second: {fileID: 2100000, guid: 3296c8a5057c2cc4aa9d000b5704d243, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows | dusty rose anodised rim
+    second: {fileID: 2100000, guid: 0e9c8d11515c89247a4bb920bc91aa12, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows | glacial blue edge tint
+    second: {fileID: 2100000, guid: 7e445973c55700e46add5d4038292560, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows | midnight optical gasket
+    second: {fileID: 2100000, guid: b7177ba923aee4d4ca1d83cadaad78a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows | oxide gasket
+    second: {fileID: 2100000, guid: 829ab982645e13548a3f89e352f6d631, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Windows | polar night glass
+    second: {fileID: 2100000, guid: 24bd637dd9138c64bb519aa3aa28e579, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 0
+    importBlendShapes: 0
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 2
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 0
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
