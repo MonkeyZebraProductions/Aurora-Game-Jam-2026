@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3200115499418954245}
   - component: {fileID: 4374013554406761255}
+  - component: {fileID: 4653873545315417936}
   m_Layer: 0
   m_Name: FluxLever
   m_TagString: Untagged
@@ -54,6 +55,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.104664, y: 0.13885687, z: 0.07549191}
   m_Center: {x: 0.000000024214387, y: 0.05735158, z: 0.027215265}
+--- !u!114 &4653873545315417936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3624893152982152242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 111187b4f9386df479e690bebee994c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ControlDeskButtons
+  OnInteracted:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &6729976211476935326
 GameObject:
   m_ObjectHideFlags: 0

@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8362187817707796301}
   - component: {fileID: 8126148558868092269}
+  - component: {fileID: 9116136972978427021}
   m_Layer: 0
   m_Name: PulseButton
   m_TagString: Untagged
@@ -54,6 +55,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.08738001, y: 0.08738001, z: 0.02635007}
   m_Center: {x: -0.000000011175871, y: -0.0000000062479053, z: 0.011304979}
+--- !u!114 &9116136972978427021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4194888012888370868}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 111187b4f9386df479e690bebee994c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ControlDeskButtons
+  OnInteracted:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &8382699669378923831
 GameObject:
   m_ObjectHideFlags: 0

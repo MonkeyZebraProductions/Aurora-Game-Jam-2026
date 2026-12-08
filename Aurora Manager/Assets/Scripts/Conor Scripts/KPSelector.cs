@@ -14,6 +14,9 @@ public class KPSelector : MonoBehaviour
     [SerializeField]
     private TextMeshProUGUI KPText;
 
+    [SerializeField]
+    private Transform marker;
+
     private Vector2 magneticNorth = new Vector2(85.7f, 138.6f);
     private DateTime date = new DateTime(2026, 12, 4);
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -31,24 +34,29 @@ public class KPSelector : MonoBehaviour
 
     private void OnMouseDown()
     {
-        var ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+        GetKP(Input.mousePosition);
+    }
+
+    public void GetKP(Vector3 relativeposition)
+    {
+        var ray = Camera.main.ScreenPointToRay(relativeposition);
 
         RaycastHit hit = new RaycastHit();
 
         if (Physics.Raycast(ray, out hit))
         {
-
+            if(marker != null) marker.position = hit.point;
             float lat = LatFromVector3(hit.point, sphereCollider.radius).x;
-            
-            Coordinate c = new Coordinate(LatFromVector3(hit.point, sphereCollider.radius).x , LatFromVector3(hit.point, sphereCollider.radius).y,date);
+
+            Coordinate c = new Coordinate(LatFromVector3(hit.point, sphereCollider.radius).x, LatFromVector3(hit.point, sphereCollider.radius).y, date);
             Magnetic m = c.GetMagnetic(DataModel.WMM2025);
-            float magneticLat = (float)(Math.Atan(Math.Tan(m.MagneticFieldElements.Inclination*Mathf.Deg2Rad) / 2)*Mathf.Rad2Deg)-1.8f;
+            float magneticLat = (float)(Math.Atan(Math.Tan(m.MagneticFieldElements.Inclination * Mathf.Deg2Rad) / 2) * Mathf.Rad2Deg) - 1.8f;
             //magneticLat = Mathf.Abs(magneticLat);
 
             int KPvalue;
-            if(magneticLat > 0)
+            if (magneticLat > 0)
             {
-                if(magneticLat > maxNorthLatitude)
+                if (magneticLat > maxNorthLatitude)
                 {
                     KPvalue = 0;
                 }
@@ -68,7 +76,7 @@ public class KPSelector : MonoBehaviour
                 {
                     KPvalue = 4;
                 }
-                else if (magneticLat > minNorthLatitude + 12)    
+                else if (magneticLat > minNorthLatitude + 12)
                 {
                     KPvalue = 5;
                 }
@@ -100,12 +108,8 @@ public class KPSelector : MonoBehaviour
             Debug.Log(c);
             Debug.Log(magneticLat);
 
-            KPText.text = (KPvalue > 0 ? "KP Required: " + KPvalue: "Aurora unlikely to be seen");        
-       
-
-
+            KPText.text = (KPvalue > 0 ? "KP Required: " + KPvalue : "Aurora unlikely to be seen");
         }
     }
-
 
 }

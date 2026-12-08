@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7928457363249101840}
   - component: {fileID: 2188120320960120368}
+  - component: {fileID: 5381484462642432331}
   m_Layer: 0
   m_Name: FieldUpKey
   m_TagString: Untagged
@@ -54,6 +55,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.067368, y: 0.067619994, z: 0.017526483}
   m_Center: {x: 0.0000000018626451, y: 0.013280516, z: 0.004798278}
+--- !u!114 &5381484462642432331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4374813599111084532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 111187b4f9386df479e690bebee994c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ControlDeskButtons
+  OnInteracted:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &7691630167614219225
 GameObject:
   m_ObjectHideFlags: 0
