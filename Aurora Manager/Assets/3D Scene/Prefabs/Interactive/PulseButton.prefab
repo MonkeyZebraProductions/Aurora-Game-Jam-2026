@@ -67,7 +67,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 111187b4f9386df479e690bebee994c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControlDeskButtons
-  OnInteracted:
+  OnButtonDown:
+    m_PersistentCalls:
+      m_Calls: []
+  OnButtonUp:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &8382699669378923831
@@ -81,6 +84,7 @@ GameObject:
   - component: {fileID: 5444635494886479555}
   - component: {fileID: 7106081556314649127}
   - component: {fileID: 3454995989713195199}
+  - component: {fileID: 9182225213573923459}
   m_Layer: 0
   m_Name: INPUT.Pulse | red push cap
   m_TagString: Untagged
@@ -161,3 +165,25 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!95 &9182225213573923459
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8382699669378923831}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8d3fb04acb80cb24888f5006de0e2e80, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

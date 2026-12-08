@@ -67,7 +67,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 111187b4f9386df479e690bebee994c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControlDeskButtons
-  OnInteracted:
+  OnButtonDown:
+    m_PersistentCalls:
+      m_Calls: []
+  OnButtonUp:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &6729976211476935326
@@ -81,6 +84,7 @@ GameObject:
   - component: {fileID: 3966427598623746239}
   - component: {fileID: 4304944708630594572}
   - component: {fileID: 925736673141138029}
+  - component: {fileID: 8877026286378441093}
   m_Layer: 0
   m_Name: INPUT.Flux | lever
   m_TagString: Untagged
@@ -161,3 +165,25 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!95 &8877026286378441093
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6729976211476935326}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 099d1e1efbf0e3e4492f5e1f4904974c, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
