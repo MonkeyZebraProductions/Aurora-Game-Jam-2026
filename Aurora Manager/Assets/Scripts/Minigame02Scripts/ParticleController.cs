@@ -32,16 +32,6 @@ public class ParticleController : MonoBehaviour
         currentForwardSpeed = forwardSpeed;
     }
 
-    private void Update()
-    {
-        if (Input.GetKey(KeyCode.UpArrow))
-            verticalInput = 1f;
-        else if (Input.GetKey(KeyCode.DownArrow))
-            verticalInput = -1f;
-        else
-            verticalInput = 0f;
-    }
-
     private void FixedUpdate()
     {
         if (!isMoving)

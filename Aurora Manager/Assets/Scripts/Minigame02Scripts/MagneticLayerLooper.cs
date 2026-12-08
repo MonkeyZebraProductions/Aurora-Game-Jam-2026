@@ -21,6 +21,7 @@ public class MagneticLayerLooper : MonoBehaviour
     private int passedLayers;
 
     public int PassedLayers => passedLayers;
+    public int TotalLayers => totalLayers;
 
     private void Start()
     {

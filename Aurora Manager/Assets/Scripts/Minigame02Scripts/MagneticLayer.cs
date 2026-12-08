@@ -59,6 +59,7 @@ public class MagneticLayer : MonoBehaviour
             );
 
             segment.name = $"{prefix}_{i:00}";
+            segment.layer = gameObject.layer;
             segment.transform.SetParent(transform, false);
 
             segment.GetComponent<BoxCollider>().isTrigger = true;
