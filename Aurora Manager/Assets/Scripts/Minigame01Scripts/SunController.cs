@@ -3,6 +3,9 @@ using UnityEngine.UI;
 
 public class SunController : MonoBehaviour
 {
+    [Header("Game Settings")]
+    [SerializeField] private float gameDuration = 5f;
+
     [Header("Gauge")]
     [SerializeField] private Image gaugeFillImage;
     [SerializeField] private float maxEnergy = 100f;
@@ -15,16 +18,32 @@ public class SunController : MonoBehaviour
     [SerializeField] private ParticleSystem solarParticles;
     [SerializeField] private float maxEmissionRate = 80f;
 
-    private float currentEnergy = 0f;
+    private float currentEnergy;
     private float lastClickTime;
+    private float elapsedTime;
+
+    private bool isGameFinished;
 
     private void Start()
     {
+        GameData.KPI = 0;
         UpdateVisuals();
     }
 
     private void Update()
     {
+        if (isGameFinished)
+            return;
+
+        elapsedTime += Time.deltaTime;
+
+        // Finish the minigame when time runs out
+        if (elapsedTime >= gameDuration)
+        {
+            FinishGame();
+            return;
+        }
+
         // Decrease energy when the player stops pumping
         if (Time.time - lastClickTime >= decayDelay && currentEnergy > 0f)
         {
@@ -38,6 +57,9 @@ public class SunController : MonoBehaviour
 
     public void AddEnergy(float amount)
     {
+        if (isGameFinished)
+            return;
+
         lastClickTime = Time.time;
 
         currentEnergy = Mathf.Clamp(
@@ -45,6 +67,18 @@ public class SunController : MonoBehaviour
         );
 
         UpdateVisuals();
+    }
+
+    private void FinishGame()
+    {
+        isGameFinished = true;
+
+        // Convert energy to KPI
+        float normalized = Mathf.Clamp01(currentEnergy / maxEnergy);
+
+        GameData.KPI = Mathf.RoundToInt(normalized * 9f);
+
+        Debug.Log($"Minigame finished! KPI: {GameData.KPI}");
     }
 
     private void UpdateVisuals()
