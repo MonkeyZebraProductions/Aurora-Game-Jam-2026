@@ -33,6 +33,7 @@ public class ElementPeg : MonoBehaviour
         rb2d.AddForce(contactNormal*bounceMagnitude,ForceMode2D.Impulse);
         if(_emitParticle)
         {
+            Camera.main.backgroundColor = auroraColor;
             auroraBurst.Play();
         }
     }

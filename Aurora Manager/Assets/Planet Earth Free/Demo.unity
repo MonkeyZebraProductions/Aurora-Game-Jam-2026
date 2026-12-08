@@ -119,6 +119,24 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &2719262 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7557693083514384082, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+  m_PrefabInstance: {fileID: 1769790520}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2719266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2719262}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c491c0b43b727fb49bb5898493839590, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LoadSceneButton
+  SceneIndex: 3
 --- !u!1 &43863173
 GameObject:
   m_ObjectHideFlags: 0
@@ -2387,6 +2405,34 @@ PrefabInstance:
       propertyPath: m_Center.x
       value: 0.02
       objectReference: {fileID: 0}
+    - target: {fileID: 1889688414499825072, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: OnButtonUp.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1889688414499825072, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: OnButtonUp.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1889688414499825072, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: OnButtonUp.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2719266}
+    - target: {fileID: 1889688414499825072, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: OnButtonUp.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1889688414499825072, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: OnButtonUp.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: LoadScene
+      objectReference: {fileID: 0}
+    - target: {fileID: 1889688414499825072, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: OnButtonUp.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: LoadSceneButton, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 1889688414499825072, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: OnButtonUp.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 4616450496841465857, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
       propertyPath: m_Materials.Array.size
       value: 2
@@ -2623,6 +2669,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7557693083514384082, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2719266}
     - targetCorrespondingSourceObject: {fileID: 8878306911470569231, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 876362324}

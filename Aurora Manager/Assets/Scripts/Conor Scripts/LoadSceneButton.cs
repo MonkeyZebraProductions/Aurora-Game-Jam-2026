@@ -13,10 +13,13 @@ public class LoadSceneButton : MonoBehaviour
     void Start()
     {
         button = GetComponent<Button>();
-        button.onClick.AddListener(LoadScene);
+        if(button != null )
+        {
+            button.onClick.AddListener(LoadScene);
+        }
     }
 
-    void LoadScene()
+    public void LoadScene()
     {
         SceneManager.LoadScene(SceneIndex);
     }

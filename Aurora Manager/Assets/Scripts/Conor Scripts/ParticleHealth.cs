@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class ParticleHealth : MonoBehaviour
 {
@@ -6,6 +7,8 @@ public class ParticleHealth : MonoBehaviour
 
     [SerializeField]
     float damage = 1.0f;
+
+    public UnityEvent OnDeathEvent;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -18,6 +21,7 @@ public class ParticleHealth : MonoBehaviour
         if(ParticleHitCount <= 0)
         {
             Destroy(gameObject);
+            OnDeathEvent.Invoke();
         }
     }
 }
