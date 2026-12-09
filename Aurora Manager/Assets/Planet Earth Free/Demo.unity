@@ -136,7 +136,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c491c0b43b727fb49bb5898493839590, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoadSceneButton
-  SceneIndex: 3
+  SceneIndex: 1
 --- !u!1 &43863173
 GameObject:
   m_ObjectHideFlags: 0

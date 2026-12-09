@@ -8,11 +8,11 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
-  - enabled: 1
-    path: Assets/Scenes/Minigame01.unity
+  - enabled: 0
+    path: Assets/Scenes/Deprecated/Deprecated_Minigame01.unity
     guid: db93f25134d7af0438350a304e2de7df
-  - enabled: 1
-    path: Assets/Scenes/Minigame02.unity
+  - enabled: 0
+    path: Assets/Scenes/Deprecated/Deprecated_Minigame02.unity
     guid: e2e1afac24879534caf025217228b2c8
   - enabled: 1
     path: Assets/Planet Earth Free/Demo.unity
