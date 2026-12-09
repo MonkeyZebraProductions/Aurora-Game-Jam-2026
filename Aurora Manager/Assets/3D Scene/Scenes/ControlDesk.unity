@@ -1106,6 +1106,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4307992558269888018, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.0046
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307992558269888018, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.0259
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307992558269888018, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6319910806286456576, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: InitialModule.startSizeZ.minMaxState
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8233426669950707775, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.1183
+      objectReference: {fileID: 0}
     - target: {fileID: 8379676020265487455, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
       propertyPath: m_Name
       value: ControlDesk

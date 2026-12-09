@@ -3324,6 +3324,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d1023f9fd1b357149a4713d74527ac7d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SunController
+  gameDuration: 5
   gaugeFillImage: {fileID: 294707016}
   maxEnergy: 20
   decayRate: 0.5
@@ -3345,6 +3346,7 @@ Transform:
   m_Children:
   - {fileID: 890198504}
   - {fileID: 553076735}
+  - {fileID: 1983000002}
   m_Father: {fileID: 30834924}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &845817756
@@ -4344,7 +4346,7 @@ MonoBehaviour:
     m_Bits: 1
   m_VolumeTrigger: {fileID: 0}
   m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
+  m_RenderPostProcessing: 1
   m_Antialiasing: 0
   m_AntialiasingQuality: 2
   m_StopNaN: 0
@@ -5457,6 +5459,80 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!1001 &1983000001
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 843557419}
+    m_Modifications:
+    - target: {fileID: 1100000000000000001, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_Name
+      value: SunGlow
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.5933061
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.5933061
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.72423
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+--- !u!4 &1983000002 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1100000000000000002, guid: f1be3a7a48c545b3a614e7d39071c701, type: 3}
+  m_PrefabInstance: {fileID: 1983000001}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1991470447
 GameObject:
   m_ObjectHideFlags: 0
