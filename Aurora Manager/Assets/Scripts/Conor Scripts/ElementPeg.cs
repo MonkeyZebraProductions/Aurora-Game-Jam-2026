@@ -16,13 +16,39 @@ public class ElementPeg : MonoBehaviour
     [SerializeField]
     bool _emitParticle = true;
 
+    [SerializeField]
+    private GameObject singleMolecule, doubleMolecule;
+
+    private bool _setActiveDouble;
+
+    private Renderer[] renderers;
+
+    [Header("Vibration Variables")]
+    [SerializeField]
+    float vibrationSpeed = 5.0f;
+    [SerializeField]
+    float vibrationIntensity = 0.1f;
     private void Start()
     {
         Transform cameraTransform=Camera.main.transform;
         Vector2 relativePosition = Camera.main.WorldToScreenPoint(transform.position);
-        auroraColor = AuroraGradient.Evaluate(MapClass.map(Screen.height, 0, 0, 1, relativePosition.y));
+        float gradientPosition = MapClass.map(Screen.height, 0, 0, 1, relativePosition.y);
+        auroraColor = AuroraGradient.Evaluate(gradientPosition);
         ParticleSystem.MainModule burstModule = auroraBurst.main;
         burstModule.startColor = auroraColor;
+        _setActiveDouble = gradientPosition > 0.75f && gradientPosition < 0.95f;
+        if (doubleMolecule != null)
+        {
+            doubleMolecule.SetActive(_setActiveDouble);
+            doubleMolecule.transform.Rotate(new Vector3(0, 0, Random.Range(0, 360)));
+        }
+        if (singleMolecule != null) singleMolecule.SetActive(!_setActiveDouble);
+
+        renderers = GetComponentsInChildren<Renderer>();
+        foreach (Renderer renderer in renderers)
+        {
+            renderer.material.color = auroraColor;
+        }
         //auroraBurst.main = burstModule;
     }
     private void OnCollisionEnter2D(Collision2D collision)
@@ -35,6 +61,23 @@ public class ElementPeg : MonoBehaviour
         {
             Camera.main.backgroundColor = auroraColor;
             auroraBurst.Play();
+        }
+    }
+
+    private void Update()
+    {
+        Vector3 vibPosition = vibrationIntensity * new Vector3(
+            Mathf.PerlinNoise(vibrationSpeed * Time.time, 1),
+            Mathf.PerlinNoise(vibrationSpeed * Time.time, 2),
+            Mathf.PerlinNoise(vibrationSpeed * Time.time, 3));
+
+        if(_setActiveDouble)
+        {
+            if(doubleMolecule != null) doubleMolecule.transform.localPosition = vibPosition;
+        }
+        else
+        {
+            if (singleMolecule != null) singleMolecule.transform.localPosition = vibPosition;
         }
     }
 }
