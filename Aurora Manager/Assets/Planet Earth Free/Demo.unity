@@ -262,6 +262,7 @@ MonoBehaviour:
   maxNorthLatitude: 80
   KPText: {fileID: 1554960137}
   marker: {fileID: 473089751}
+  hitCamera: {fileID: 1928411723}
 --- !u!114 &136836425
 MonoBehaviour:
   m_ObjectHideFlags: 0

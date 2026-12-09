@@ -19,6 +19,9 @@ public class KPSelector : MonoBehaviour
     private Transform marker;
 
     private DateTime date = new DateTime(2026, 12, 4);
+
+    [SerializeField]
+    private Camera hitCamera;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -39,7 +42,7 @@ public class KPSelector : MonoBehaviour
 
     public void GetKP(Vector3 relativeposition)
     {
-        var ray = Camera.main.ScreenPointToRay(relativeposition);
+        var ray = hitCamera.ScreenPointToRay(relativeposition);
 
         RaycastHit hit = new RaycastHit();
 
