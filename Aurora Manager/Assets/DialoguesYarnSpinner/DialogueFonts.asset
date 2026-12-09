@@ -31,3 +31,8 @@ MonoBehaviour:
     End: </size></font>
     MarkerOffset: 0
     TotalVisibleCharacterCount: 0
+  - Marker: player
+    Start: <color=#FFA640>
+    End: </color>
+    MarkerOffset: 0
+    TotalVisibleCharacterCount: 0

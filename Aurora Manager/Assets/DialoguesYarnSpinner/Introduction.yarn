@@ -6,42 +6,57 @@ Hello?
 Is it working?
 [quiet_audio/][whisper]I swear they make my job harder every day.[/whisper]
 
--> Hello?
-    Ah, hello! 
-    There you are! 
-    Did you find your way here okay? 
-    I know it's quite dark outside, we are working on it. 
-    Anyway. 
-    I hope someone has informed you what you are gonna do here?
+-> [player]..hello?[/player]
 
--> ...
-    [loud_audio/][surprise]They didn't???![/surprise]
-    [quiet_audio/][whisper]Of course they didn't, what was I expecting…[/whisper]
-    Well then, let me tell you. 
-    You, my friend, have been given a very important task! 
-    You see that planet out there?
+Ah, hello! 
+There you are! 
+Did you find your way here okay? 
+I know it's quite dark here, electricity should be back any second.
+<<lights_on "Dialogue System">>
+<<wait 1.0>>
+Much better!
+Anyway. 
+I hope someone has informed you what you are gonna do here?
 
-    
-    <<show_earth "Dialogue System">>
-    That is Earth!
-    And your job is to create Aurora Borealis for this planet!
+-> [player]...[/player]
 
-    -> ...
-        What do you mean you don't know what that is?
-        [quiet_audio/][whisper]Did they send an amateur to this job...?[/whisper]
+[loud_audio/][surprise]They didn't???![/surprise]
+[quiet_audio/][whisper]Of course they didn't, what was I expecting…[/whisper]
+Well then, let me tell you. 
+You, my friend, have been given a very important task! 
+You see that planet out there?
 
-    [b]The Aurora[/b] is a light display visible in the far northern and southern hemispheres of Earth.
-    It is caused by charged solar particles colliding with atoms and molecules in the atmosphere.
-    Pretty cool, huh?
+<<show_earth "Dialogue System">>
+That is Earth!
+And your job is to create Aurora lights for this planet!
 
-    -> ...
+-> [player]...[/player]
 
-    What is it for?
-    [loud_audio/][surprise]What is it for?![/surprise]
-    [quiet_audio/][whisper]Actually, it is a good question.[/whisper]
-    Well, we leave the interpretation to the human, 
-    no use in racking your brain about it. 
-    Your job is to actually make it happen. 
-    So enough chit chat, let's get to work!
+What do you mean you don't know what that is?
+[quiet_audio/][whisper]Did they send an amateur to this job...?[/whisper]
+
+[b]The Aurora[/b] is a light display visible in the far northern and southern hemispheres of Earth. It is caused by charged solar particles colliding with atoms and molecules in the atmosphere.
+Pretty cool, huh?
+
+-> [player]...[/player]
+
+What is it for?
+[loud_audio/][surprise]What is it for?![/surprise]
+[quiet_audio/][whisper]Actually, it is a good question.[/whisper]
+Well, we leave the interpretation to the human, 
+no use in racking your brain about it. 
+Your job is to actually make it happen. 
+So enough chit chat, let's get to work!
+
+You see the control panel in front of you? 
+
+<<console_spotlight_on "Dialogue System">>
+
+This is how you control the entire station and the process of creating the Aurora. 
+To actually create it you have to go through several steps 
+but do not worry, I am sure you will be great at it! 
+
+<<wait 0.5>>
+<<load_scene "Dialogue System" "Minigame01">>
 
 ===
