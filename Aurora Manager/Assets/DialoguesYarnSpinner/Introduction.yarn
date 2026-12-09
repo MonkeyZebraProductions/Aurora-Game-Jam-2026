@@ -1,0 +1,47 @@
+title: Introduction
+tags: 
+position: 501.00000059604645,293
+---
+Hello?
+Is it working?
+[quiet_audio/][whisper]I swear they make my job harder every day.[/whisper]
+
+-> Hello?
+    Ah, hello! 
+    There you are! 
+    Did you find your way here okay? 
+    I know it's quite dark outside, we are working on it. 
+    Anyway. 
+    I hope someone has informed you what you are gonna do here?
+
+-> ...
+    [loud_audio/][surprise]They didn't???![/surprise]
+    [quiet_audio/][whisper]Of course they didn't, what was I expecting…[/whisper]
+    Well then, let me tell you. 
+    You, my friend, have been given a very important task! 
+    You see that planet out there?
+
+    
+    <<show_earth "Dialogue System">>
+    That is Earth!
+    And your job is to create Aurora Borealis for this planet!
+
+    -> ...
+        What do you mean you don't know what that is?
+        [quiet_audio/][whisper]Did they send an amateur to this job...?[/whisper]
+
+    [b]The Aurora[/b] is a light display visible in the far northern and southern hemispheres of Earth.
+    It is caused by charged solar particles colliding with atoms and molecules in the atmosphere.
+    Pretty cool, huh?
+
+    -> ...
+
+    What is it for?
+    [loud_audio/][surprise]What is it for?![/surprise]
+    [quiet_audio/][whisper]Actually, it is a good question.[/whisper]
+    Well, we leave the interpretation to the human, 
+    no use in racking your brain about it. 
+    Your job is to actually make it happen. 
+    So enough chit chat, let's get to work!
+
+===
