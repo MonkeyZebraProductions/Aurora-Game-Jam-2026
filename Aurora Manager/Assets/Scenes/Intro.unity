@@ -441,7 +441,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8379676020265487455, guid: a629d7320fbc4ce28fbae678d75bc094, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9151673287107466981, guid: a629d7320fbc4ce28fbae678d75bc094, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1291,7 +1291,7 @@ PrefabInstance:
     - target: {fileID: 2958262986520364888, guid: 52571f68872914e24837210513edea1d, type: 3}
       propertyPath: m_sharedMaterial
       value: 
-      objectReference: {fileID: 7963025617096421029, guid: a166f325e37c0f94980356556ed6839a, type: 2}
+      objectReference: {fileID: 1449596046080513172, guid: a166f325e37c0f94980356556ed6839a, type: 2}
     - target: {fileID: 2958262986520364888, guid: 52571f68872914e24837210513edea1d, type: 3}
       propertyPath: m_hasFontAssetChanged
       value: 0
@@ -3897,7 +3897,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &751281883
 Transform:
   m_ObjectHideFlags: 0
@@ -4078,7 +4078,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d1023f9fd1b357149a4713d74527ac7d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SunController
-  gameDuration: 5
+  KPICap: 4
   gaugeFillImage: {fileID: 294707016}
   maxEnergy: 20
   decayRate: 0.5
@@ -4552,7 +4552,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &987623060
 Transform:
   m_ObjectHideFlags: 0
@@ -5792,6 +5792,7 @@ MonoBehaviour:
   sfxSource: {fileID: 1726740178}
   lightsOnSFX: {fileID: 8300000, guid: 4dbb78c030013da4ebf6c93669d936f1, type: 3}
   spotLightOnSFX: {fileID: 8300000, guid: 19812c25dc96dff458e0419e55bbbfeb, type: 3}
+  sunController: {fileID: 0}
 --- !u!114 &1423416886
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6656,7 +6657,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8379676020265487455, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8541471795433368715, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
       propertyPath: m_Materials.Array.size
@@ -8223,6 +8224,10 @@ PrefabInstance:
     - target: {fileID: 6116063909041399232, guid: 88a5d6e0e38ef7e43b6b92785b24037d, type: 3}
       propertyPath: m_Name
       value: Option Item
+      objectReference: {fileID: 0}
+    - target: {fileID: 6116063909041399232, guid: 88a5d6e0e38ef7e43b6b92785b24037d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

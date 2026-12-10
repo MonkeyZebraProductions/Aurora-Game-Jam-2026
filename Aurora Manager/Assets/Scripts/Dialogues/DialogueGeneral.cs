@@ -4,8 +4,9 @@ using Yarn.Unity;
 using Yarn.Markup;
 using System.Threading;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
-public class DialogueSound : ActionMarkupHandler
+public class DialogueGeneral : ActionMarkupHandler
 {
     [SerializeField] private AudioSource audioSource;
 
@@ -131,5 +132,11 @@ public class DialogueSound : ActionMarkupHandler
 
         if (audioSource != null)
             audioSource.Stop();
+    }
+
+    [YarnCommand("load_scene")]
+    public void LoadScene(string sceneName)
+    {
+        SceneManager.LoadScene(sceneName);
     }
 }

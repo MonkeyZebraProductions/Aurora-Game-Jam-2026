@@ -4,7 +4,7 @@ using Yarn.Unity;
 using System.Collections;
 using UnityEngine.SceneManagement;
 
-public class DialogueCommands : MonoBehaviour
+public class Intro_Introduction : MonoBehaviour
 {
     [Header("Monitor")]
     [SerializeField] private Image imageScreen;
@@ -22,6 +22,9 @@ public class DialogueCommands : MonoBehaviour
     [SerializeField] private AudioSource sfxSource;
     [SerializeField] private AudioClip lightsOnSFX;
     [SerializeField] private AudioClip spotLightOnSFX;
+
+    [Header("Minigames")]
+    [SerializeField] private SunController sunController;
 
     [YarnCommand("show_earth")]
     public void ShowEarth()
@@ -65,11 +68,6 @@ public class DialogueCommands : MonoBehaviour
     public void ConsoleSpotlightOff()
     {
         consoleSpotlight.SetActive(false);
-    }
-
-    [YarnCommand("load_scene")]
-    public void LoadScene(string sceneName)
-    {
-        SceneManager.LoadScene(sceneName);
+        sfxSource.PlayOneShot(spotLightOnSFX);
     }
 }

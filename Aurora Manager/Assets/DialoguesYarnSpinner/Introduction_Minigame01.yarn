@@ -1,0 +1,22 @@
+title: Introduction_Minigame01
+tags: 
+position: 501.00000059604645,293
+---
+Here we have the Sun. 
+Try to pull on the lever up and down to produce charged particles
+that will fly from the sun into the space. 
+
+<<wait_for_minigame01 "Dialogue System">>
+
+[surprise]Amazing![/surprise]
+That bar on the right shows you how strong the solar activity you just triggered actually is. 
+Keep that number in mind. 
+It's really important! 
+It's called KP index and signals how visible the Aurora will be in different areas of the Earth
+
+Let's move on.
+
+<<wait 0.5>>
+<<load_scene "Dialogue System" "Intro_Minigame02">>
+
+===

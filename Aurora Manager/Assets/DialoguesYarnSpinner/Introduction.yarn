@@ -54,9 +54,10 @@ You see the control panel in front of you?
 
 This is how you control the entire station and the process of creating the Aurora. 
 To actually create it you have to go through several steps 
+<<console_spotlight_off "Dialogue System">>
 but do not worry, I am sure you will be great at it! 
 
 <<wait 0.5>>
-<<load_scene "Dialogue System" "Minigame01">>
+<<load_scene "Dialogue System" "Intro_Minigame01">>
 
 ===

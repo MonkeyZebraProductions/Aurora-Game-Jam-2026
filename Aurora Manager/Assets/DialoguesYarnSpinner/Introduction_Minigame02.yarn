@@ -1,0 +1,20 @@
+title: Introduction_Minigame02
+tags: 
+position: 501.00000059604645,293
+---
+Look, it's one of the particles from the Sun!
+It is now flying through our Solar system, as something called a [b]Solar Wind[/b].
+To make it through to Earth,
+they have to pass its electromagnetic field. 
+[i]It's not the easiest thing to do.[/i]
+You should probably help them.
+
+These electromagnetic fields are truly a hassle. 
+But I guess it's useful for humans. 
+[whisper]I don't think they would have survived on this planet without its electromagnetic field.[/whisper]
+Anyway, you didn't do half bad!
+
+<<wait 0.5>>
+<<load_scene "Dialogue System" "Demo">>
+
+===
