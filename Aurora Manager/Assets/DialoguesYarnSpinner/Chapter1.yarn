@@ -1,8 +1,11 @@
 ﻿title: Chapter1
 ---
+<<declare $index = 0>>
 Hello there friend! 
 I am back! 
 <<safe_wait "Dialogue System" 1.0>>
+<<set_image "Dialogue System" 0>>
+<<set $index to $index + 1>>
 Yes I know I said one or two millennia,
 but you know how it is. 
 Time goes by in the blink of an eye, right?!
@@ -17,7 +20,10 @@ I didn't think you could pull it off but here we are.
 
 -> [player]...[/player]
 
-[whisper]Anyway, let's get into it.[/whisper]
+[quiet_audio/][whisper]Anyway, let's get into it.[/whisper]
+
+<<set_image "Dialogue System" 1>>
+<<set $index to $index + 1>>
 
 Your Auroras actually caused quite a ruckus down on Earth. 
 You have no idea. 
@@ -26,9 +32,45 @@ For example, in Finnland people call it “revontulet”.
 Fox fires. 
 They believe that a magical fox runs across the sky and its tail sweeps the snow up in the heavens to make it spark.
 
+<<set_image "Dialogue System" 2>>
+<<set $index to $index + 1>>
+
 Or the Sámi. 
 They believe the lights are the dangerous souls of the dead.
 Whenever there is an Aurora they do not allow to whistle or wave or even sing at it.
 Otherwise they would come down and take your head. 
 So you always need to keep your hood up!
+
+<<set_image "Dialogue System" 3>>
+<<set $index to $index + 1>>
+In some other countries they even say the Aurora is a warning of war or disease especially when you make them red. 
+Others further south say its dragons or fire or warriors preparing for battle. 
+Truly the human imagination is boundless.
+Isn't it beautiful making something so impactful that it reaches so many?
+
+<<set_image "Dialogue System" 4>>
+<<set $index to $index + 1>>
+Look! Humans even tried to paint some of your Auroras. 
+<<set_image "Dialogue System" 5>>
+<<set $index to $index + 1>>
+Aren't they so cool? 
+<<set_image "Dialogue System" 6>>
+<<set $index to $index + 1>>
+And all of them are so different from each other, 
+<<set_image "Dialogue System" 7>>
+<<set $index to $index + 1>>
+truly a master piece each single one!
+<<set_image "Dialogue System" 8>>
+<<set $index to $index + 1>>
+[quiet_audio/][whisper]Maybe I should ask them to draw me one day, capture my beauty...[/whisper]
+
+-> [player]...[/player]
+
+What? Nothing! Nothing! I wasnt mumbling anything!
+<<set_image "Dialogue System" 9>>
+<<set $index to $index + 1>>
+Anyway, I gotta get going again. 
+You're not the only one on my list to visit, can't spend all my time with you. 
+Don't do anything crazy, yeah? 
+See you…sometime again!”
 ===

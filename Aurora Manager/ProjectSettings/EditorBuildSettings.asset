@@ -38,5 +38,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Intro_Minigame02.unity
     guid: 935d173f8e93c424ebfbd5efb7949332
+  - enabled: 1
+    path: Assets/Scenes/Chapter1.unity
+    guid: 2def4c912c5fe8447a4d1b095f15faa2
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
