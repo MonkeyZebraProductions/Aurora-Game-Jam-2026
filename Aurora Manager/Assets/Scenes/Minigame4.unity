@@ -1923,6 +1923,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ControlDesk
       objectReference: {fileID: 0}
+    - target: {fileID: 8541471795433368715, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8541471795433368715, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a49ee875dd462854095272431fe223f5, type: 2}
     - target: {fileID: 9151673287107466981, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
       propertyPath: m_LocalPosition.x
       value: -102.451004
