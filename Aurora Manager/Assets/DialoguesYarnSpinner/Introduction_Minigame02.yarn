@@ -8,8 +8,15 @@ To make it through to Earth,
 they have to pass its electromagnetic field. 
 [i]It's not the easiest thing to do.[/i]
 You should probably help them.
+<<wait 0.5>>
+See those up and down arrows on your console?
+Press them to control the particle.
+
+<<start_particle "Dialogue System">>
+<<wait_for_minigame02 "Dialogue System">>
 
 These electromagnetic fields are truly a hassle. 
+Definitely not all of the solar particles make it through.
 But I guess it's useful for humans. 
 [whisper]I don't think they would have survived on this planet without its electromagnetic field.[/whisper]
 Anyway, you didn't do half bad!

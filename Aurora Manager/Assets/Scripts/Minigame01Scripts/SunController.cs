@@ -4,7 +4,8 @@ using UnityEngine.UI;
 public class SunController : MonoBehaviour
 {
     [Header("Game Settings")]
-    [SerializeField] private float gameDuration = 5f;
+   // [SerializeField] private float gameDuration = 5f;
+    [SerializeField] private float KPICap = 4f;
 
     [Header("Gauge")]
     [SerializeField] private Image gaugeFillImage;
@@ -23,6 +24,7 @@ public class SunController : MonoBehaviour
     private float elapsedTime;
 
     private bool isGameFinished;
+    public bool IsGameFinished => isGameFinished;
 
     private void Start()
     {
@@ -37,12 +39,22 @@ public class SunController : MonoBehaviour
 
         elapsedTime += Time.deltaTime;
 
-        // Finish the minigame when time runs out
-        if (elapsedTime >= gameDuration)
+        float normalized = Mathf.Clamp01(currentEnergy / maxEnergy);
+
+        float currentKPI = Mathf.RoundToInt(normalized * 9f);
+
+        if (currentKPI >= KPICap)
         {
             FinishGame();
             return;
         }
+
+        // Finish the minigame when time runs out
+        // if (elapsedTime >= gameDuration)
+        // {
+        //     FinishGame();
+        //     return;
+        // }
 
         // Decrease energy when the player stops pumping
         if (Time.time - lastClickTime >= decayDelay && currentEnergy > 0f)

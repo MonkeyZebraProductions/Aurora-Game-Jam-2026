@@ -14,17 +14,32 @@ public class MagneticLayerLooper : MonoBehaviour
     [SerializeField] private float spacing = 8f;
     [SerializeField] private float passedOffset = 1.5f;
 
+    public int PassedLayers => passedLayers;
+    public int TotalLayers => totalLayers;
+
+    public bool IsGameFinished => passedLayers >= totalLayers;
+    public bool IsGameStarted => isGameStarted;
+
     private readonly Queue<MagneticLayer> layers = new();
 
     private float lastLayerX;
     private int generatedLayers;
     private int passedLayers;
 
-    public int PassedLayers => passedLayers;
-    public int TotalLayers => totalLayers;
+    private bool isGameStarted;
 
     private void Start()
     {
+        particle.StopMovement();
+    }
+
+    public void StartGame()
+    {
+        if (isGameStarted)
+            return;
+
+        isGameStarted = true;
+
         lastLayerX = particle.transform.position.x
                      + startOffset - spacing;
 
@@ -44,10 +59,17 @@ public class MagneticLayerLooper : MonoBehaviour
 
             PlaceLayer(layer);
         }
+
+        particle.StartMovement();
+
+        Debug.Log("Minigame started!");
     }
 
     private void FixedUpdate()
     {
+        if (!isGameStarted || IsGameFinished)
+            return;
+
         while (layers.Count > 0 &&
                particle.transform.position.x >
                layers.Peek().XPosition + passedOffset)
@@ -84,7 +106,7 @@ public class MagneticLayerLooper : MonoBehaviour
             layer.gameObject.SetActive(false);
         }
 
-        if (passedLayers == totalLayers)
+        if (IsGameFinished)
         {
             particle.StopMovement();
             Debug.Log("Minigame completed!");

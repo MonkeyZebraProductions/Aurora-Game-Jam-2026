@@ -1085,7 +1085,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &755526602
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2022,7 +2022,7 @@ PrefabInstance:
       addedObject: {fileID: 1171516328}
     - targetCorrespondingSourceObject: {fileID: 7262066351540048079, guid: 52571f68872914e24837210513edea1d, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1171516327}
+      addedObject: {fileID: 1171516333}
     - targetCorrespondingSourceObject: {fileID: 3859336322602399711, guid: 52571f68872914e24837210513edea1d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1171516330}
@@ -2061,19 +2061,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3859336322602399711, guid: 52571f68872914e24837210513edea1d, type: 3}
   m_PrefabInstance: {fileID: 1171516321}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1171516327
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1171516322}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4d63dcc023666b84bb630b8472c21a63, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Intro_Minigame01
-  sunController: {fileID: 0}
 --- !u!114 &1171516328
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2122,6 +2109,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: YarnSpinner.Unity::PaletteMarkerProcessor
   palette: {fileID: 11400000, guid: f670b7b30a8709c4199a0bbdd1f926b4, type: 2}
   lineProvider: {fileID: 0}
+--- !u!114 &1171516333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1171516322}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce9ea4befc1661d4aaf71e5198882335, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Intro_Minigame02
+  magneticLayerLooper: {fileID: 174491764}
 --- !u!1 &1174707927
 GameObject:
   m_ObjectHideFlags: 0
@@ -3085,6 +3085,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 842531346669290859, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
       propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3895789525763143387, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4616450496841465857, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}

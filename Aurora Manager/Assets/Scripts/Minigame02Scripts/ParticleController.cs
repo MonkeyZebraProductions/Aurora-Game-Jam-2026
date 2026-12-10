@@ -24,7 +24,7 @@ public class ParticleController : MonoBehaviour
     private float currentForwardSpeed;
 
     private bool isHit;
-    private bool isMoving = true;
+    private bool isMoving = false;
 
     private void Awake()
     {
@@ -63,10 +63,18 @@ public class ParticleController : MonoBehaviour
         verticalInput = 0f;
     }
 
+    public void StartMovement()
+    {
+        verticalInput = 0f;
+        isMoving = true;
+    }
+
     public void StopMovement()
     {
+        verticalInput = 0f;
         isMoving = false;
     }
+
 
     private void OnTriggerEnter(Collider other)
     {
