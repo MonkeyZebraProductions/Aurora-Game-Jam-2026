@@ -3,6 +3,7 @@ using UnityEngine.UI;
 using Yarn.Unity;
 using System.Collections;
 using UnityEngine.SceneManagement;
+using System.Threading;
 
 public class Intro_Introduction : MonoBehaviour
 {
@@ -39,7 +40,7 @@ public class Intro_Introduction : MonoBehaviour
     }
 
     [YarnCommand("lights_on")]
-    public IEnumerator LightsOn()
+    public void LightsOn()
     {
         controlDeskLightsOff.SetActive(false);
         lightingOff.SetActive(false);
@@ -48,11 +49,25 @@ public class Intro_Introduction : MonoBehaviour
         controlDesk.SetActive(true);
         lighting.SetActive(true);
 
-        yield return new WaitForSeconds(0.5f);
+        // yield return new WaitForSeconds(0.5f);
+        // lightingOff.SetActive(true);
+        // lighting.SetActive(false);
+
+        // yield return new WaitForSeconds(0.2f);
+        // lighting.SetActive(true);
+        // lightingOff.SetActive(false);
+    }
+
+    [YarnCommand("lights_off")]
+    public void LightsOff()
+    {
         lightingOff.SetActive(true);
         lighting.SetActive(false);
+    }
 
-        yield return new WaitForSeconds(0.2f);
+    [YarnCommand("lights_finally_on")]
+    public void LightsFinallyOn()
+    {
         lighting.SetActive(true);
         lightingOff.SetActive(false);
     }

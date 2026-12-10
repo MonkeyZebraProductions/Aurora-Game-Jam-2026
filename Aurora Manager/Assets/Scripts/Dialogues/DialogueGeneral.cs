@@ -139,4 +139,20 @@ public class DialogueGeneral : ActionMarkupHandler
     {
         SceneManager.LoadScene(sceneName);
     }
+
+    [YarnCommand("safe_wait")]
+    public async YarnTask SafeWait(
+        float seconds,
+        CancellationToken cancellationToken)
+    {
+        float elapsed = 0f;
+
+        while (elapsed < seconds &&
+            !cancellationToken.IsCancellationRequested)
+        {
+            elapsed += Time.unscaledDeltaTime;
+
+            await YarnTask.Yield();
+        }
+    }
 }

@@ -16,7 +16,7 @@ It's called KP index and signals how visible the Aurora will be in different are
 
 Let's move on.
 
-<<wait 0.5>>
+<<safe_wait "Dialogue System" 0.5>>
 <<load_scene "Dialogue System" "Intro_Minigame02">>
 
 ===

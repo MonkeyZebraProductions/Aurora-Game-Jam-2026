@@ -12,8 +12,16 @@ Ah, hello!
 There you are! 
 Did you find your way here okay? 
 I know it's quite dark here, electricity should be back any second.
+
 <<lights_on "Dialogue System">>
-<<wait 1.0>>
+<<safe_wait "Dialogue System" 0.5>>
+
+<<lights_off "Dialogue System">>
+<<safe_wait "Dialogue System" 0.2>>
+
+<<lights_finally_on "Dialogue System">>
+<<safe_wait "Dialogue System" 1.0>>
+
 Much better!
 Anyway. 
 I hope someone has informed you what you are gonna do here?
@@ -57,7 +65,7 @@ To actually create it you have to go through several steps
 <<console_spotlight_off "Dialogue System">>
 but do not worry, I am sure you will be great at it! 
 
-<<wait 0.5>>
+<<safe_wait "Dialogue System" 0.5>>
 <<load_scene "Dialogue System" "Intro_Minigame01">>
 
 ===

@@ -21,7 +21,7 @@ But I guess it's useful for humans.
 [whisper]I don't think they would have survived on this planet without its electromagnetic field.[/whisper]
 Anyway, you didn't do half bad!
 
-<<wait 0.5>>
+<<safe_wait "Dialogue System" 0.5>>
 <<load_scene "Dialogue System" "Demo">>
 
 ===

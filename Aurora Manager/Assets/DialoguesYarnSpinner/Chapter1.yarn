@@ -2,7 +2,7 @@
 ---
 Hello there friend! 
 I am back! 
-<<wait 1.0>>
+<<safe_wait "Dialogue System" 1.0>>
 Yes I know I said one or two millennia,
 but you know how it is. 
 Time goes by in the blink of an eye, right?!
