@@ -63,11 +63,16 @@ public class Intro_Introduction : MonoBehaviour
     {
         lightingOff.SetActive(true);
         lighting.SetActive(false);
+
+        // yield return new WaitForSeconds(0.2f);
+        // lighting.SetActive(true);
+        // lightingOff.SetActive(false);
     }
 
     [YarnCommand("lights_finally_on")]
     public void LightsFinallyOn()
     {
+
         lighting.SetActive(true);
         lightingOff.SetActive(false);
     }

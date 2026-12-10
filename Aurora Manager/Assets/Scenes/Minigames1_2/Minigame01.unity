@@ -3324,7 +3324,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d1023f9fd1b357149a4713d74527ac7d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SunController
-  gameDuration: 5
+  KPICap: 4
   gaugeFillImage: {fileID: 294707016}
   maxEnergy: 20
   decayRate: 0.5
@@ -5937,7 +5937,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &2128676975
 MonoBehaviour:
   m_ObjectHideFlags: 0

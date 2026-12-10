@@ -4,6 +4,10 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody))]
 public class ParticleController : MonoBehaviour
 {
+    [Header("Sound")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip impactSFX;
+
     [Header("Movement")]
     [SerializeField] private float forwardSpeed = 3f;
     [SerializeField] private float verticalSpeed = 3f;
@@ -90,6 +94,9 @@ public class ParticleController : MonoBehaviour
     private IEnumerator HitRoutine()
     {
         isHit = true;
+
+        // Play sound
+        audioSource.PlayOneShot(impactSFX);
 
         // Apply movement penalty
         currentForwardSpeed = forwardSpeed * hitSpeedMultiplier;
