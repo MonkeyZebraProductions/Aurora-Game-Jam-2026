@@ -7,6 +7,8 @@ public class LoadSceneButton : MonoBehaviour
 {
     [SerializeField]
     private int SceneIndex = 0;
+    [SerializeField]
+    private string sceneName;
     private Button button;
     //private TextMeshProUGUI buttonText;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -21,7 +23,7 @@ public class LoadSceneButton : MonoBehaviour
 
     public void LoadScene()
     {
-        SceneManager.LoadScene(SceneIndex);
+        SceneManager.LoadScene(sceneName);
     }
 
 }

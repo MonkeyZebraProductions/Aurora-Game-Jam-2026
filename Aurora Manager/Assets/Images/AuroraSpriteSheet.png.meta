@@ -1,0 +1,3600 @@
+fileFormatVersion: 2
+guid: 9321f2c706f167946bc29ef6fbad7290
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5352879773543093377
+    second: AuroraSpriteSheet_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15283
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b279ce430c6b5b0800000000000000
+      internalID: -5352879773543093377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 15283
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7405f63d3d7b8a41bf579208f1a0d3e
+      internalID: -1892861468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 15283
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4ff67065861c0e45b55a62ab363536c
+      internalID: 1134357485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 15283
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b52f1cf1917b1c43bd3686d09d31c49
+      internalID: -1352721954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 15283
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eb6278729f979942a9f5200d65fa046
+      internalID: 1019926620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14756
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad2d61b3a5640d243b161a1e06f0cbcf
+      internalID: 1415292607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 14756
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73a84b88c01d34241b78414fc8aa3419
+      internalID: -946623442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 14756
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf27f349f586d7144999e58fef3e0d89
+      internalID: -1555516902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 14756
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 538bc916b30262348aed94c1930a3afe
+      internalID: 2127750171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 14756
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ebba8d54837dbb46ac0d32072713a15
+      internalID: -1066221526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14229
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f55ccb8d5d395a44bc8b41e9bbc5b5d
+      internalID: 2064032682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 14229
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62a062df3179a4f4dabf018bed24e5e7
+      internalID: 521049274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 14229
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c25b7cd993adbc4429fe02d3249140d1
+      internalID: 223107317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 14229
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e476bd0290b83aa41a50f4a9940202ea
+      internalID: -1119431709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 14229
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99594e2acdd0d414ea99c1752edf8620
+      internalID: 1244158093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13702
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a53321793fd98f408e296d53911a5cc
+      internalID: -1224175705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 13702
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 195c39454dc387744bcbde980d8238c4
+      internalID: -389595619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 13702
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c38caf812466fac49bf04e6d1d5939cf
+      internalID: -791494830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 13702
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2992513c81874714381b312b2bb8801f
+      internalID: 1859993735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 13702
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b12a79f977e653244851523f21538119
+      internalID: -1988894834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13175
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 822356b14793deb42a8d3a3ae1d95dfc
+      internalID: -1217212664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 13175
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3808dc90bd892944c8a8cdbb897953ef
+      internalID: 1957575128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 13175
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79153a71182501448858fa34e95c1f4f
+      internalID: 68960188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 13175
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 880017bdeaccc9345b0f141e0c0e1316
+      internalID: 887395775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 13175
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6e59280114252c4aac535441e098577
+      internalID: 358841528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 12648
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3104a70ebec7b2c49a169565240a8ed9
+      internalID: 1090846275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 12648
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07e718559ee2c7c4092c4c26e12d8767
+      internalID: 765527567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 12648
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8ff3d975c1f73e4391c83fe818025f0
+      internalID: 1723563376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 12648
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afca4957f842de64b93b5a4a5feab68e
+      internalID: -383674385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 12648
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45073204a3e08e041a83cf759ac60308
+      internalID: 353522482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 12121
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b6db2849d348524b9fa4c1bd94902f9
+      internalID: -1619184470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 12121
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b437b66e6bea6f84b8d1093ede3bfb9e
+      internalID: 513376315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 12121
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c58fb924b5709b446b69993cdcb3b1ea
+      internalID: 6302932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 12121
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c84a21be19c1cf540b90fad7df2ec259
+      internalID: -1274114504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 12121
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5299693cdf74a4e42b025fa87e0b1471
+      internalID: 388972321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11594
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 723822cc7a2c96d4dbe0f1ed14de4403
+      internalID: -341864036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 11594
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 785086f1f79cc094b9395d732a41b22f
+      internalID: -1341722847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 11594
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49ad61ca116315642be6895186392181
+      internalID: -1077207633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 11594
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 959cbbd8210812f4fa0f36f930db6218
+      internalID: 172280119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 11594
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2a3adef7cedb444aa7fff84bafe7507
+      internalID: 477714724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11067
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 848188c10ec563a438c2a64e8a015640
+      internalID: -918893561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 11067
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a635359bb359c054b9348abb37190812
+      internalID: -1664856715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 11067
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fa3e049556f6b6489046e64a2578522
+      internalID: 896874732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 11067
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e005de76970ac3143a6de3112b135dd1
+      internalID: -1345319534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 11067
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 245515364e0ae734f9c6f5709b8ca3f7
+      internalID: -1997456932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10540
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f82d5850b0c7394283a77272e20150b
+      internalID: -168896110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 10540
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4c970cd6de92804a8f365c8a9085fa1
+      internalID: 345497989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_47
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 10540
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af77b0638af769448a9fe71576b1b584
+      internalID: -1016826667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_48
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 10540
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b085a3eaacddaba469c24b2e2be9e442
+      internalID: 31176217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_49
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 10540
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1d98b6925b157a408e217af507437eb
+      internalID: 1807872108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10013
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 672d81cab0aa77145aa46bbdcb6035c1
+      internalID: 194481144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_51
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 10013
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8035f5b6e1aeeae4fa0c3aae91294253
+      internalID: -1334927740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_52
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 10013
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e466119a4117ff14fb71dcbfc29c2d26
+      internalID: -888226131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_53
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 10013
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 733ace656ddd27f44a722dfff50453f0
+      internalID: -1404874266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_54
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 10013
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60b58f92dc6f8144181126935b6966af
+      internalID: 892835803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9486
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59c098fd282f3f04183f03ba35d72a08
+      internalID: -1321693011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_56
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 9486
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b746c673a32af242b303a98016b8cb2
+      internalID: -859233351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_57
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 9486
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 935ac3fe846da6b4b9b85dab3800a5d8
+      internalID: -665778519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_58
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 9486
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2834a5df5ee3864dbcf92db3bcc0909
+      internalID: -1667686322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_59
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 9486
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65c7e1c1d6cf8ca42b82e4bcf13cc687
+      internalID: -1346786050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8959
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05cf7a1ad757c20408f943329841cf05
+      internalID: -1709663748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_61
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 8959
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49d186fd78402b040bcb91aadf159950
+      internalID: -671968170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_62
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 8959
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf0674134068ccb47a5e72f87e75378c
+      internalID: -789683420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_63
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 8959
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b89d7431110c5d94c9672a6155f0c958
+      internalID: -1077930361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_64
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 8959
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceba9fac9180e0f47b1094095e4ed438
+      internalID: 2042262139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8432
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35e2b4cc5abfd43428f144e0117765fc
+      internalID: -1561094311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_66
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 8432
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90185e80abe29ee42932846dd5a5b119
+      internalID: -1019680512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_67
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 8432
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26a7fe680709a6c408bdbdd7f79f08e9
+      internalID: 1609248997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_68
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 8432
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4db4ce3d063e7604d91fed391cbda2f2
+      internalID: -1919912588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_69
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 8432
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a4d15bec16ad2f408d1259f4aa9dba2
+      internalID: -2014855630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7905
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a814efbc48005804190fceaf0755c2d4
+      internalID: 656249891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_71
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 7905
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95ce4afd4f8a0064e81fba9c06ead42d
+      internalID: 1048768375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_72
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 7905
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d58c348359fb2104bbd9c54dcdcd5b09
+      internalID: 1544683015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_73
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 7905
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 506873e55d4b9fc4dafc68ee27db3389
+      internalID: -1468772249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_74
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 7905
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e64b809f0cdcf7b45b04e61db3ec4e20
+      internalID: -2005719468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_75
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7378
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d4688ab2c52aef4fbbab554da277457
+      internalID: 701530022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_76
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 7378
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45e7138a89bcc6d40b328d3ea584fa73
+      internalID: -931697482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_77
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 7378
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3be8c75170b89bb43a0d2fdf8d890b8e
+      internalID: -1546427633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_78
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 7378
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acf98ff820e199644a70931942b87ffb
+      internalID: -205625168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_79
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 7378
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95150ebd2203fd0469cc46c5ab5adaff
+      internalID: -744113357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6851
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d6735f4646a16a4fb6cd751c4b2c553
+      internalID: -1880122985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_81
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 6851
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4016923a1bf3304e898f80cb228ae1a
+      internalID: 204100779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_82
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 6851
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0446ab2f4c2f3a54cbeb735891a14980
+      internalID: -655640207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_83
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 6851
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1ec6011cada527498a6dbd8f27f623d
+      internalID: 19574365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_84
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 6851
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0831ecd487af0b445b09d251df888497
+      internalID: -1541776332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_85
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6324
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60caba25bb2ea0845821991e9abfc0a3
+      internalID: 1262992461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_86
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 6324
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4451509e19e2bf54aa9481da457944db
+      internalID: 152828635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_87
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 6324
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 383b9b3499b9abc4ea4cb609fd9dac57
+      internalID: -1047128393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_88
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 6324
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a96ff029842ba614ca7f27f2cc341968
+      internalID: -865048150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_89
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 6324
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f010f3b83fe63a94a92eea09cd311efc
+      internalID: 1971423166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5797
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ea4b7ff38f2422468981d5850a4247a
+      internalID: -1533031031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_91
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 5797
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32397a55e9472b34ca48ef3b1af33046
+      internalID: 77947700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_92
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 5797
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5487591c0927bf449513d8e71d5c580
+      internalID: 2129096061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_93
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 5797
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c35e7ce42e89dac4b9a6b4cbf7c07977
+      internalID: -461158442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_94
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 5797
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a57b0850d0e5ded40b82dd193c123e5c
+      internalID: 1375802756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_95
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5270
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 313dbebbc93d5ba438716885a580e074
+      internalID: -54987354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_96
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 5270
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 173e42057f54f3a43be22eafa5f3d0b3
+      internalID: -1235376921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_97
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 5270
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51a7a505417ad7f409ad9684b8d2885d
+      internalID: -146225002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_98
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 5270
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 109f943afe08b93458c8ede0514c84c6
+      internalID: 1836973542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_99
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 5270
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5e0c70fa308b204dbac4a46d7f15c05
+      internalID: -746215343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4743
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6077b4cff5ebca44e955e8640d716de4
+      internalID: -396618569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_101
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 4743
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c95051dad32e91546a8fa61d3ffe15a3
+      internalID: 409416204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_102
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 4743
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f571196c27170ff408fdbf57fc902188
+      internalID: -873600890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_103
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 4743
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3c4e660e20ceef4e9e7f246e6b21fba
+      internalID: 1568398165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_104
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 4743
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 104fb117bbe11ad42a3cd453fa3f690d
+      internalID: 1140898755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4216
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 650001ad9fe0f8f4594abd91a6d6dd73
+      internalID: -2023770372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_106
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 4216
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e405331ab4020ae4282a59d9b6ca9fc2
+      internalID: 1131716404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_107
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 4216
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06f5f677cb7669548965a0587f188491
+      internalID: 1473857875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_108
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 4216
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 872ae5e1ac4af5844b4fd3bfd86ac437
+      internalID: 2127789323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_109
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 4216
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fca83d3db44613348bda174fcb39ad42
+      internalID: 514760812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3689
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d403476ba8c193947b625e8fc061a593
+      internalID: 1287250940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_111
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 3689
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a65388a27ada7d44581a1af7764f7906
+      internalID: -1373685165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_112
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 3689
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bb3838fdc849a14b828c4196cea49fb
+      internalID: 704288618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_113
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 3689
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c2f7526a3ab57847b029a86a26d75f9
+      internalID: 1046654529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_114
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 3689
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11905e826e1ae204989e17d7e55ab010
+      internalID: -971335264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_115
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3162
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5093ffe025bbce4297e3b1b136a5482
+      internalID: -2080771878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_116
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 3162
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9d3bf871851c2e47b2268d41ea70378
+      internalID: -642066873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_117
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 3162
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f11f13dc1d027e1418ed11250918539a
+      internalID: 977132943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_118
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 3162
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64073d3291dcf864f8deae2cc211f289
+      internalID: 603713912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_119
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 3162
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac6f2e68b50c625488d9594529993e25
+      internalID: 1490037499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2635
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60fec3c4e38b4474299a9991f09e6745
+      internalID: -1585740363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_121
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 2635
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1bb77096a003ad4cbe63b979e2ce10f
+      internalID: 1351839109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_122
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 2635
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd6afcc0796057743a40b49a34996e0e
+      internalID: 1116182668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_123
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 2635
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31cb1d9abd168fa4ba9eb9e3993da978
+      internalID: 936186162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_124
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 2635
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 931daaf749b7ae84bb8e6159e20d4a66
+      internalID: 1806409824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_125
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2108
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a25e80ad0a9dfd4fa79f403b389c263
+      internalID: 629807142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_126
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 2108
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 657f51e35e1cd9147b64bc1953236e19
+      internalID: -1382337123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_127
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 2108
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89e494b1e04ff364d9e55c8f70cb5cc3
+      internalID: -1774300736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_128
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 2108
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efb9322ee5484474ca936cce2355be0a
+      internalID: 1483263830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_129
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 2108
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f07af7a87b896804f8004e4f7df4a8ca
+      internalID: 1606612920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_130
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1581
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c1866b4c0dab9f4aa4afb215406c480
+      internalID: -1133231544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_131
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1581
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edf077c6147a1b043ac7441a9922986a
+      internalID: 348470913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_132
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 1581
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30690f3830437994286df8518940befc
+      internalID: -414185146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_133
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 1581
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b21b302fa1a16694e8c69a8df57bed89
+      internalID: -154679828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_134
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 1581
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 993b74ccdd9e5bf4fba6e20534ef27d2
+      internalID: -46207336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_135
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1054
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79ac1951a6d732b4f8e6a28ee4c7757a
+      internalID: -45877996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_136
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1054
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9528d136dac922e4481e1d89dbf4deb7
+      internalID: 1088054305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_137
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 1054
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca6838d1b84a09e48a3a3184685c69fe
+      internalID: 1826275201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_138
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 1054
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80e90834a7eb6ec4294e6afb38c2b895
+      internalID: 985791899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_139
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 1054
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 941794520d808a243a3c62c104f2ffad
+      internalID: 1212914906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_140
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 527
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d15ce7f71230ae64a832c6d98def8c69
+      internalID: -797477614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_141
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 527
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dcd8d2526f66a448b908106233540bf
+      internalID: -34002538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_142
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 527
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca3a3fe276000174da825ff39dfbd646
+      internalID: 1317632595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_143
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 527
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c001d4bdd8bb0c4fbf6c44b0c89c433
+      internalID: 453185748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_144
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 527
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 764bd04530a9cc7429a03a78479eeb4f
+      internalID: 181250102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_145
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d97bfe58614e4f24aad9b0334b14fa9a
+      internalID: 958585537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_146
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 0
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5157269aa0b8664480ae1e9bb55be59
+      internalID: 1721433123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_147
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 0
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ee5123a809b7714c9a726845fa656fc
+      internalID: -823270095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_148
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 0
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 601a3f4e72aaa454faab40b1719eee9c
+      internalID: -467204059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AuroraSpriteSheet_149
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 0
+        width: 820
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e82189f52e6a77e49aec81857ecfe2ad
+      internalID: -2025280530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a706c28078972934babd3cb5c302f41a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":30.0},"gridSpriteSize":{"x":820.0,"y":527.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      AuroraSpriteSheet_0: -5352879773543093377
+      AuroraSpriteSheet_1: -1892861468
+      AuroraSpriteSheet_10: 2064032682
+      AuroraSpriteSheet_100: -396618569
+      AuroraSpriteSheet_101: 409416204
+      AuroraSpriteSheet_102: -873600890
+      AuroraSpriteSheet_103: 1568398165
+      AuroraSpriteSheet_104: 1140898755
+      AuroraSpriteSheet_105: -2023770372
+      AuroraSpriteSheet_106: 1131716404
+      AuroraSpriteSheet_107: 1473857875
+      AuroraSpriteSheet_108: 2127789323
+      AuroraSpriteSheet_109: 514760812
+      AuroraSpriteSheet_11: 521049274
+      AuroraSpriteSheet_110: 1287250940
+      AuroraSpriteSheet_111: -1373685165
+      AuroraSpriteSheet_112: 704288618
+      AuroraSpriteSheet_113: 1046654529
+      AuroraSpriteSheet_114: -971335264
+      AuroraSpriteSheet_115: -2080771878
+      AuroraSpriteSheet_116: -642066873
+      AuroraSpriteSheet_117: 977132943
+      AuroraSpriteSheet_118: 603713912
+      AuroraSpriteSheet_119: 1490037499
+      AuroraSpriteSheet_12: 223107317
+      AuroraSpriteSheet_120: -1585740363
+      AuroraSpriteSheet_121: 1351839109
+      AuroraSpriteSheet_122: 1116182668
+      AuroraSpriteSheet_123: 936186162
+      AuroraSpriteSheet_124: 1806409824
+      AuroraSpriteSheet_125: 629807142
+      AuroraSpriteSheet_126: -1382337123
+      AuroraSpriteSheet_127: -1774300736
+      AuroraSpriteSheet_128: 1483263830
+      AuroraSpriteSheet_129: 1606612920
+      AuroraSpriteSheet_13: -1119431709
+      AuroraSpriteSheet_130: -1133231544
+      AuroraSpriteSheet_131: 348470913
+      AuroraSpriteSheet_132: -414185146
+      AuroraSpriteSheet_133: -154679828
+      AuroraSpriteSheet_134: -46207336
+      AuroraSpriteSheet_135: -45877996
+      AuroraSpriteSheet_136: 1088054305
+      AuroraSpriteSheet_137: 1826275201
+      AuroraSpriteSheet_138: 985791899
+      AuroraSpriteSheet_139: 1212914906
+      AuroraSpriteSheet_14: 1244158093
+      AuroraSpriteSheet_140: -797477614
+      AuroraSpriteSheet_141: -34002538
+      AuroraSpriteSheet_142: 1317632595
+      AuroraSpriteSheet_143: 453185748
+      AuroraSpriteSheet_144: 181250102
+      AuroraSpriteSheet_145: 958585537
+      AuroraSpriteSheet_146: 1721433123
+      AuroraSpriteSheet_147: -823270095
+      AuroraSpriteSheet_148: -467204059
+      AuroraSpriteSheet_149: -2025280530
+      AuroraSpriteSheet_15: -1224175705
+      AuroraSpriteSheet_16: -389595619
+      AuroraSpriteSheet_17: -791494830
+      AuroraSpriteSheet_18: 1859993735
+      AuroraSpriteSheet_19: -1988894834
+      AuroraSpriteSheet_2: 1134357485
+      AuroraSpriteSheet_20: -1217212664
+      AuroraSpriteSheet_21: 1957575128
+      AuroraSpriteSheet_22: 68960188
+      AuroraSpriteSheet_23: 887395775
+      AuroraSpriteSheet_24: 358841528
+      AuroraSpriteSheet_25: 1090846275
+      AuroraSpriteSheet_26: 765527567
+      AuroraSpriteSheet_27: 1723563376
+      AuroraSpriteSheet_28: -383674385
+      AuroraSpriteSheet_29: 353522482
+      AuroraSpriteSheet_3: -1352721954
+      AuroraSpriteSheet_30: -1619184470
+      AuroraSpriteSheet_31: 513376315
+      AuroraSpriteSheet_32: 6302932
+      AuroraSpriteSheet_33: -1274114504
+      AuroraSpriteSheet_34: 388972321
+      AuroraSpriteSheet_35: -341864036
+      AuroraSpriteSheet_36: -1341722847
+      AuroraSpriteSheet_37: -1077207633
+      AuroraSpriteSheet_38: 172280119
+      AuroraSpriteSheet_39: 477714724
+      AuroraSpriteSheet_4: 1019926620
+      AuroraSpriteSheet_40: -918893561
+      AuroraSpriteSheet_41: -1664856715
+      AuroraSpriteSheet_42: 896874732
+      AuroraSpriteSheet_43: -1345319534
+      AuroraSpriteSheet_44: -1997456932
+      AuroraSpriteSheet_45: -168896110
+      AuroraSpriteSheet_46: 345497989
+      AuroraSpriteSheet_47: -1016826667
+      AuroraSpriteSheet_48: 31176217
+      AuroraSpriteSheet_49: 1807872108
+      AuroraSpriteSheet_5: 1415292607
+      AuroraSpriteSheet_50: 194481144
+      AuroraSpriteSheet_51: -1334927740
+      AuroraSpriteSheet_52: -888226131
+      AuroraSpriteSheet_53: -1404874266
+      AuroraSpriteSheet_54: 892835803
+      AuroraSpriteSheet_55: -1321693011
+      AuroraSpriteSheet_56: -859233351
+      AuroraSpriteSheet_57: -665778519
+      AuroraSpriteSheet_58: -1667686322
+      AuroraSpriteSheet_59: -1346786050
+      AuroraSpriteSheet_6: -946623442
+      AuroraSpriteSheet_60: -1709663748
+      AuroraSpriteSheet_61: -671968170
+      AuroraSpriteSheet_62: -789683420
+      AuroraSpriteSheet_63: -1077930361
+      AuroraSpriteSheet_64: 2042262139
+      AuroraSpriteSheet_65: -1561094311
+      AuroraSpriteSheet_66: -1019680512
+      AuroraSpriteSheet_67: 1609248997
+      AuroraSpriteSheet_68: -1919912588
+      AuroraSpriteSheet_69: -2014855630
+      AuroraSpriteSheet_7: -1555516902
+      AuroraSpriteSheet_70: 656249891
+      AuroraSpriteSheet_71: 1048768375
+      AuroraSpriteSheet_72: 1544683015
+      AuroraSpriteSheet_73: -1468772249
+      AuroraSpriteSheet_74: -2005719468
+      AuroraSpriteSheet_75: 701530022
+      AuroraSpriteSheet_76: -931697482
+      AuroraSpriteSheet_77: -1546427633
+      AuroraSpriteSheet_78: -205625168
+      AuroraSpriteSheet_79: -744113357
+      AuroraSpriteSheet_8: 2127750171
+      AuroraSpriteSheet_80: -1880122985
+      AuroraSpriteSheet_81: 204100779
+      AuroraSpriteSheet_82: -655640207
+      AuroraSpriteSheet_83: 19574365
+      AuroraSpriteSheet_84: -1541776332
+      AuroraSpriteSheet_85: 1262992461
+      AuroraSpriteSheet_86: 152828635
+      AuroraSpriteSheet_87: -1047128393
+      AuroraSpriteSheet_88: -865048150
+      AuroraSpriteSheet_89: 1971423166
+      AuroraSpriteSheet_9: -1066221526
+      AuroraSpriteSheet_90: -1533031031
+      AuroraSpriteSheet_91: 77947700
+      AuroraSpriteSheet_92: 2129096061
+      AuroraSpriteSheet_93: -461158442
+      AuroraSpriteSheet_94: 1375802756
+      AuroraSpriteSheet_95: -54987354
+      AuroraSpriteSheet_96: -1235376921
+      AuroraSpriteSheet_97: -146225002
+      AuroraSpriteSheet_98: 1836973542
+      AuroraSpriteSheet_99: -746215343
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

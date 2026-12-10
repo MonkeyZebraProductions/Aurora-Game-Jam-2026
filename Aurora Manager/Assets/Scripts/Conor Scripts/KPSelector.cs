@@ -59,7 +59,7 @@ public class KPSelector : MonoBehaviour
             float KPvalue;
             if (magneticInc < maxNorthLatitude && magneticInc > minNorthLatitude)
             {
-                KPvalue = MapClass.map(maxNorthLatitude+4, minNorthLatitude, 0, 9, (float)magneticInc);
+                KPvalue = MapClass.map(maxNorthLatitude+2, minNorthLatitude, 0, 9, (float)magneticInc);
             }
             else
             {

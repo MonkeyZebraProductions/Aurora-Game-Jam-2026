@@ -31,6 +31,7 @@ public class KPRotator : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        KPIndex = GameData.KPI;
         currentMaxZRotation = MapClass.map(0, 9, 0, MaxRotation, KPIndex);
         targetRotation = Quaternion.Euler(0, 0, currentMaxZRotation);
         rb2d = particle.GetComponent<Rigidbody2D>();

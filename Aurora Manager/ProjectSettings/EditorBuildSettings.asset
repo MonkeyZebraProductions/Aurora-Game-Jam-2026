@@ -29,5 +29,14 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Minigame4.unity
     guid: b3daf15d2790c82489345a9361c17e14
+  - enabled: 1
+    path: Assets/Scenes/Intro_Aurora.unity
+    guid: c5fab3a5a59d59647baffe51ba176b19
+  - enabled: 1
+    path: Assets/Scenes/Intro_Minigame01.unity
+    guid: 57164c23f43b0f54195c8f5e04d606b4
+  - enabled: 1
+    path: Assets/Scenes/Intro_Minigame02.unity
+    guid: 935d173f8e93c424ebfbd5efb7949332
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
