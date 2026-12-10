@@ -15,6 +15,15 @@ EditorBuildSettings:
     path: Assets/Scenes/Deprecated/Deprecated_Minigame02.unity
     guid: e2e1afac24879534caf025217228b2c8
   - enabled: 1
+    path: Assets/Scenes/Intro.unity
+    guid: b67dad1d9c43004459fddd3b9ea3c05f
+  - enabled: 1
+    path: Assets/Scenes/Minigame01.unity
+    guid: fc83148b5f3420340b90b048abaf76be
+  - enabled: 1
+    path: Assets/Scenes/Minigame02.unity
+    guid: 5a3555f7fa09d2e4997712b15a1a18f5
+  - enabled: 1
     path: Assets/Planet Earth Free/Demo.unity
     guid: df593a320500c864b944dbe6d9028b42
   - enabled: 1

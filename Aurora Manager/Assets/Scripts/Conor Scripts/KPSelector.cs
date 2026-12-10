@@ -59,7 +59,7 @@ public class KPSelector : MonoBehaviour
             float KPvalue;
             if (magneticInc < maxNorthLatitude && magneticInc > minNorthLatitude)
             {
-                KPvalue = MapClass.map(maxNorthLatitude, minNorthLatitude, 0, 9, (float)magneticInc);
+                KPvalue = MapClass.map(maxNorthLatitude+4, minNorthLatitude, 0, 9, (float)magneticInc);
             }
             else
             {
@@ -69,7 +69,7 @@ public class KPSelector : MonoBehaviour
             Debug.Log(c);
             Debug.Log(magneticInc);
 
-            KPText.text = (KPvalue > 0 ? "KP Required: " + KPvalue : "Aurora unlikely to be seen");
+            KPText.text = (KPvalue > 0 ? "KP Required: " + String.Format("{0:0.##}", KPvalue) : "Aurora unlikely to be seen");
         }
     }
 
