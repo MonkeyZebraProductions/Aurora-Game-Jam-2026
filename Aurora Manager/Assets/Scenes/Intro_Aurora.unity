@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: f0742823962d31b4ebfa4be9309ddd4e, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -93,8 +93,8 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
-  m_LightingSettings: {fileID: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: 5270e216747efed49bd8a31fdbea22e0, type: 2}
+  m_LightingSettings: {fileID: 4890085278179872738, guid: 5e3ff839d88c2dd4c88292ef5aab0b3c, type: 2}
 --- !u!196 &4
 NavMeshSettings:
   serializedVersion: 2
@@ -1478,9 +1478,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: ControlDesk
       objectReference: {fileID: 0}
+    - target: {fileID: 8379676020265487455, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 9151673287107466981, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0
+      value: -104
       objectReference: {fileID: 0}
     - target: {fileID: 9151673287107466981, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1675,7 +1679,7 @@ Transform:
   m_GameObject: {fileID: 1605445083}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -104, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1812,7 +1816,7 @@ Transform:
   m_GameObject: {fileID: 1636006116}
   serializedVersion: 2
   m_LocalRotation: {x: 0.000000030128408, y: 0.99906343, z: -0.04326975, w: 0.00000005087256}
-  m_LocalPosition: {x: 0.03999948, y: 0.48778126, z: 1.7000601}
+  m_LocalPosition: {x: -103.96, y: 0.48778126, z: 1.7000601}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
