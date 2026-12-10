@@ -16,11 +16,14 @@ public class MonitorToCameraMap : MonoBehaviour
     private float yOffset = 50f;
 
     private AudioSource clickSfx;
+    private float screenWidthMultiplier,screenHeightMultiplier=1;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         kPSelector = FindAnyObjectByType<KPSelector>();
         clickSfx = GetComponent<AudioSource>();
+        screenWidthMultiplier = Screen.width / 1920;
+        screenHeightMultiplier = Screen.height / 1080;
     }
 
     private void OnMouseDown()
@@ -34,7 +37,7 @@ public class MonitorToCameraMap : MonoBehaviour
             Debug.Log(hit.point);
             float newX = MapClass.map(minCameraBounds.x,maxCameraBounds.x,0,Screen.width,hit.point.x);
             float newY = MapClass.map(maxCameraBounds.y, minCameraBounds.y, 0, Screen.height, hit.point.y);
-            kPSelector.GetKP(new Vector3(newX-xOffset,newY-yOffset));
+            kPSelector.GetKP(new Vector3(newX-(xOffset* screenWidthMultiplier), newY-(yOffset*screenHeightMultiplier)));
             clickSfx.Play();
         }
     }
