@@ -435,13 +435,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 750749734790852356, guid: a629d7320fbc4ce28fbae678d75bc094, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 842531346669290859, guid: a629d7320fbc4ce28fbae678d75bc094, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8379676020265487455, guid: a629d7320fbc4ce28fbae678d75bc094, type: 3}
       propertyPath: m_Name
       value: ControlDesk_LightsOff
       objectReference: {fileID: 0}
     - target: {fileID: 8379676020265487455, guid: a629d7320fbc4ce28fbae678d75bc094, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9151673287107466981, guid: a629d7320fbc4ce28fbae678d75bc094, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3897,7 +3905,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &751281883
 Transform:
   m_ObjectHideFlags: 0
@@ -4552,7 +4560,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &987623060
 Transform:
   m_ObjectHideFlags: 0
@@ -6619,6 +6627,10 @@ PrefabInstance:
       propertyPath: OnInteracted.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 7675999620366057467, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7993657479516148451, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
       propertyPath: OnButtonDown.m_PersistentCalls.m_Calls.Array.size
       value: 0
@@ -6657,7 +6669,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8379676020265487455, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8541471795433368715, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
       propertyPath: m_Materials.Array.size
@@ -6713,12 +6725,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 9151673287107466981, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+      insertIndex: 4
+      addedObject: {fileID: 1843028277}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 8878306911470569231, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 876362324}
   m_SourcePrefab: {fileID: 100100000, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+--- !u!4 &1769790521 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 9151673287107466981, guid: 98c6decfcc14dad4ea1718278f1be8b0, type: 3}
+  m_PrefabInstance: {fileID: 1769790520}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1781370288
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6989,6 +7009,68 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!1001 &1843028276
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1769790521}
+    m_Modifications:
+    - target: {fileID: 5207767746205520915, guid: 4cc5b1ebead204649981a512c1ef2314, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.5318527
+      objectReference: {fileID: 0}
+    - target: {fileID: 5207767746205520915, guid: 4cc5b1ebead204649981a512c1ef2314, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.47399187
+      objectReference: {fileID: 0}
+    - target: {fileID: 5207767746205520915, guid: 4cc5b1ebead204649981a512c1ef2314, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.041775625
+      objectReference: {fileID: 0}
+    - target: {fileID: 5207767746205520915, guid: 4cc5b1ebead204649981a512c1ef2314, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.96448696
+      objectReference: {fileID: 0}
+    - target: {fileID: 5207767746205520915, guid: 4cc5b1ebead204649981a512c1ef2314, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.04709275
+      objectReference: {fileID: 0}
+    - target: {fileID: 5207767746205520915, guid: 4cc5b1ebead204649981a512c1ef2314, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.25979832
+      objectReference: {fileID: 0}
+    - target: {fileID: 5207767746205520915, guid: 4cc5b1ebead204649981a512c1ef2314, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0072155297
+      objectReference: {fileID: 0}
+    - target: {fileID: 5207767746205520915, guid: 4cc5b1ebead204649981a512c1ef2314, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5207767746205520915, guid: 4cc5b1ebead204649981a512c1ef2314, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5207767746205520915, guid: 4cc5b1ebead204649981a512c1ef2314, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8450425700515503865, guid: 4cc5b1ebead204649981a512c1ef2314, type: 3}
+      propertyPath: m_Name
+      value: CalendarScreen (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4cc5b1ebead204649981a512c1ef2314, type: 3}
+--- !u!4 &1843028277 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5207767746205520915, guid: 4cc5b1ebead204649981a512c1ef2314, type: 3}
+  m_PrefabInstance: {fileID: 1843028276}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1873434498
 GameObject:
   m_ObjectHideFlags: 0
