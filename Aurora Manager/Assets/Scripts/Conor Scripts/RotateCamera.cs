@@ -18,7 +18,7 @@ public class RotateCamera : MonoBehaviour
     {
         if(_buttonDown)
         {
-            pivot.Rotate(new Vector3(0, (_right ? 1 : -1) *Time.fixedDeltaTime* CamSpeed, 0));
+            pivot.Rotate(new Vector3((_right ? 1 : -1) * Time.fixedDeltaTime * CamSpeed, 0, 0));
         }
     }    
 

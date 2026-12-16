@@ -9,7 +9,7 @@ public class SpinFree : MonoBehaviour {
 	public bool spin;
 	[Tooltip("Spin the parent object instead of the object this script is attached to")]
 	public bool spinParent;
-	public float speed = 10f;
+	public float spinSpeed = 10f;
 
 	[HideInInspector]
 	public bool clockwise = true;
@@ -17,6 +17,8 @@ public class SpinFree : MonoBehaviour {
 	public float direction = 1f;
 	[HideInInspector]
 	public float directionChangeSpeed = 2f;
+
+	private float speedMultiplier = 1;
 
 	// Update is called once per frame
 	void Update() {
@@ -27,15 +29,27 @@ public class SpinFree : MonoBehaviour {
 		if (spin) {
 			if (clockwise) {
 				if (spinParent)
-					transform.parent.transform.Rotate(Vector3.up, (speed * direction) * Time.deltaTime);
+					transform.parent.transform.Rotate(Vector3.up, (spinSpeed * direction) * Time.deltaTime);
 				else
-					transform.Rotate(Vector3.up, (speed * direction) * Time.deltaTime);
+					transform.Rotate(Vector3.up, (spinSpeed * direction) * Time.deltaTime);
 			} else {
 				if (spinParent)
-					transform.parent.transform.Rotate(-Vector3.up, (speed * direction) * Time.deltaTime);
+					transform.parent.transform.Rotate(-Vector3.up, (spinSpeed * direction) * Time.deltaTime);
 				else
-					transform.Rotate(-Vector3.up, (speed * direction) * Time.deltaTime);
+					transform.Rotate(-Vector3.up, (spinSpeed * direction) * Time.deltaTime);
 			}
 		}
 	}
+
+	public void SpeedUp(float speed)
+	{
+        speedMultiplier = speed;
+        spinSpeed *= speedMultiplier;
+	}
+
+	public void SlowDown()
+	{
+        spinSpeed /= speedMultiplier;
+    }
+
 }

@@ -1,5 +1,6 @@
 using UnityEngine;
 using Map;
+using TMPro;
 
 public class MonitorToCameraMap : MonoBehaviour
 {
@@ -7,13 +8,21 @@ public class MonitorToCameraMap : MonoBehaviour
     [SerializeField]
     private Camera MonitorCamera;
     [SerializeField]
-    private Vector2 minCameraBounds;
+    private Vector2 minCameraBounds ,webGLMinCameraBounds;
     [SerializeField]
-    private Vector2 maxCameraBounds;
+    private Vector2 maxCameraBounds, webGLMaxCameraBounds;
     [SerializeField]
     private float xOffset = 200f;
     [SerializeField]
     private float yOffset = 50f;
+
+    [SerializeField]
+    private float webGLXOffset = 200f;
+    [SerializeField]
+    private float webGLYOffset = 50f;
+
+    [SerializeField]
+    private bool _webGL = false;
 
     private AudioSource clickSfx;
     private float screenWidthMultiplier,screenHeightMultiplier=1;
@@ -34,10 +43,10 @@ public class MonitorToCameraMap : MonoBehaviour
         if (Physics.Raycast(ray, out hit))
         {
             //Debug.Log(Input.mousePosition);
-            Debug.Log(hit.point);
-            float newX = MapClass.map(minCameraBounds.x,maxCameraBounds.x,0,Screen.width,hit.point.x);
-            float newY = MapClass.map(maxCameraBounds.y, minCameraBounds.y, 0, Screen.height, hit.point.y);
-            kPSelector.GetKP(new Vector3(newX-(xOffset* screenWidthMultiplier), newY-(yOffset*screenHeightMultiplier)));
+            float newX = MapClass.map((_webGL ? webGLMinCameraBounds.x:minCameraBounds.x), (_webGL ? webGLMaxCameraBounds.x : maxCameraBounds.x),0,Screen.width,hit.point.x);
+            float newY = MapClass.map((_webGL ? webGLMaxCameraBounds.y : maxCameraBounds.y), (_webGL ? webGLMinCameraBounds.y : minCameraBounds.y), 0, Screen.height, hit.point.y);
+            Debug.Log(hit.point + " + " + new Vector2(newX,newY));
+            kPSelector.GetKPMouse(new Vector3(newX-(_webGL ? webGLXOffset: xOffset), newY- (_webGL ? webGLYOffset : yOffset)));
             clickSfx.Play();
         }
     }

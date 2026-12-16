@@ -37,18 +37,35 @@ public class KPSelector : MonoBehaviour
 
     private void OnMouseDown()
     {
-        GetKP(Input.mousePosition);
+        GetKPMouse(Input.mousePosition);
     }
 
-    public void GetKP(Vector3 relativeposition)
+    private void Update()
+    {
+        GetKPMarker();
+    }
+
+    public void GetKPMarker()
+    {
+        Ray ray = new Ray(marker.position, marker.forward);
+        Debug.DrawRay(marker.position, marker.forward);
+        GetKP(ray);
+    }
+
+    public void GetKPMouse(Vector3 relativeposition)
     {
         var ray = hitCamera.ScreenPointToRay(relativeposition);
 
+        GetKP(ray);
+    }
+
+    private void GetKP(Ray ray)
+    {
         RaycastHit hit = new RaycastHit();
 
         if (Physics.Raycast(ray, out hit))
         {
-            if(marker != null) marker.position = hit.point;
+            //if (marker != null) marker.position = hit.point;
             float lat = LatFromVector3(hit.point, sphereCollider.radius).x;
 
             Coordinate c = new Coordinate(LatFromVector3(hit.point, sphereCollider.radius).x, LatFromVector3(hit.point, sphereCollider.radius).y, date);
@@ -59,15 +76,15 @@ public class KPSelector : MonoBehaviour
             float KPvalue;
             if (magneticInc < maxNorthLatitude && magneticInc > minNorthLatitude)
             {
-                KPvalue = MapClass.map(maxNorthLatitude+2, minNorthLatitude, 0, 9, (float)magneticInc);
+                KPvalue = MapClass.map(maxNorthLatitude + 2, minNorthLatitude, 0, 9, (float)magneticInc);
             }
             else
             {
                 KPvalue = 0;
-                
+
             }
-            Debug.Log(c);
-            Debug.Log(magneticInc);
+            //Debug.Log(c);
+            //Debug.Log(magneticInc);
 
             KPText.text = (KPvalue > 0 ? "KP Required: " + String.Format("{0:0.##}", KPvalue) : "Aurora unlikely to be seen");
         }
