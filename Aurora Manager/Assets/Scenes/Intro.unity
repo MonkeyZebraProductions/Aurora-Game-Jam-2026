@@ -4004,7 +4004,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!108 &837438361
 Light:
   m_ObjectHideFlags: 0
@@ -4341,9 +4341,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   MonitorCamera: {fileID: 1991470449}
   minCameraBounds: {x: -103.45, y: 0.77}
+  webGLMinCameraBounds: {x: 0, y: 0}
   maxCameraBounds: {x: -104.3, y: 0.37}
+  webGLMaxCameraBounds: {x: 0, y: 0}
   xOffset: 200
   yOffset: 20
+  webGLXOffset: 200
+  webGLYOffset: 50
+  _webGL: 0
 --- !u!114 &884127899
 MonoBehaviour:
   m_ObjectHideFlags: 0
