@@ -1,7 +1,7 @@
 ﻿title: Chapter1
 ---
 <<declare $index = 0>>
-Hello there friend! 
+[loud_audio/][surprise]Hello there friend![/surprise]
 I am back! 
 <<safe_wait "Dialogue System" 1.0>>
 <<set_image "Dialogue System" 0>>
@@ -12,11 +12,11 @@ Time goes by in the blink of an eye, right?!
 
 -> [player]...[/player]
 
-Now don't be mad, 
+Now don't be mad.
 I have actually got you a present. 
-A report from Earth, and what people think about your Auroras. 
+A report from Earth, and humanity's reviews of your Auroras. 
+[quiet_audio/][whisper]I didn't think you could pull it off but here we are.[/whisper]
 Good job, by the way!
-I didn't think you could pull it off but here we are.
 
 -> [player]...[/player]
 
@@ -26,7 +26,7 @@ I didn't think you could pull it off but here we are.
 <<set $index to $index + 1>>
 
 Your Auroras actually caused quite a ruckus down on Earth. 
-You have no idea. 
+You have no idea!
 They thought it was aaaaall kinds of things. 
 For example, in Finland people call it “revontulet”. 
 Fox fires. 
@@ -43,14 +43,16 @@ So you always need to keep your hood up!
 
 <<set_image "Dialogue System" 3>>
 <<set $index to $index + 1>>
-In some other countries they even say the Aurora is a warning of war or disease especially when you make them red. 
-Others further south say its dragons or fire or warriors preparing for battle. 
+In some other countries they even say the Aurora is a warning of war or disease,
+especially when thw sky turns red. 
+Others further south say it is fire or dragons or warriors preparing for battle. 
 Truly the human imagination is boundless.
 Isn't it beautiful making something so impactful that it reaches so many?
 
 <<set_image "Dialogue System" 4>>
 <<set $index to $index + 1>>
-Look! Humans even tried to paint some of your Auroras. 
+Look! 
+Humans even tried to paint some of your Auroras. 
 <<set_image "Dialogue System" 5>>
 <<set $index to $index + 1>>
 Aren't they so cool? 
@@ -66,11 +68,13 @@ truly a master piece each single one!
 
 -> [player]...[/player]
 
-What? Nothing! Nothing! I wasnt mumbling anything!
+What? 
+[loud_audio/][surprise]Nothing! Nothing! I wasnt mumbling anything![/surprise]
 <<set_image "Dialogue System" 9>>
 <<set $index to $index + 1>>
 Anyway, I gotta get going again. 
 You're not the only one on my list to visit, can't spend all my time with you. 
 Don't do anything crazy, yeah? 
-See you…sometime again!”
+See you… 
+Sometime again!
 ===

@@ -1,0 +1,71 @@
+﻿title: Chapter2
+---
+
+Ha, didn't think you would hear from me again so soon, 
+did you?! 
+But after the stunt you just pulled, 
+maaan you really know how to cause some havoc!
+
+-> [player]...[/player]
+
+What stunt?
+[quiet_audio/][whisper]Ah, don't play stupid with me.[/whisper]
+You know what you did.
+
+-> [player]...[/player]
+
+[loud_audio/][surprise]What do you mean you don't!?[/surprise]
+That massive solar flare you made? 
+It was so impactful the humans gave it a name! 
+Carrington Event, 
+after the guy who first spotted it.
+
+-> [player]...[/player]
+
+I really need to spell it out to you?! 
+The massive solar flare you created triggered an intense geomagnetic storm.
+[loud_audio/][surprise]You basically lit up earth during the night![/surprise]
+It was even visible in areas where it shouldn't be! 
+And even worse, you disrupted their communication. 
+You overwhelmed their telegraph network and some stations caught on fire!
+[quiet_audio/][whisper]People must have been terrified...[/whisper]
+
+-> [player]...[/player]
+
+Of course, you've done these things before.
+But humans have evolved!
+They do all kinds of things with electricity now and you are disrupting them when you go full power. 
+You gotta be more careful.
+
+<<safe_wait "Dialogue System" 0.5>>
+
+There is even a projection that in a millenia the humans are gonna send some stuff up here. 
+Satellites or something, 
+[quiet_audio/][whisper]and your storm is gonna cause so much trouble.[/whisper]
+And do we want to cause trouble?
+
+-> [player]...[/player]
+
+[loud_audio/][surprise]Correct, we don't![/surprise]
+So be good and keep everything on a…
+manageable level, yeah? 
+Promise?
+
+-> [player]...[/player]
+
+What would happen???
+Well...
+I guess it would disrupt a lot of communication systems for the humans on Earth. 
+There are going to start relying a lot on those satellites for connecting with each other all over the world. 
+Power would go out for a while and GPS would get unreliable, affecting traffic and flights. 
+[loud_audio/][surprise]So just dont do it![/surprise]
+
+-> [player]...[/player]
+
+Great!
+[quiet_audio/][whisper]I don't trust this kid...[/whisper]
+Well, then. 
+Don't do anything I wouldn't do! 
+See you around!
+
+===
