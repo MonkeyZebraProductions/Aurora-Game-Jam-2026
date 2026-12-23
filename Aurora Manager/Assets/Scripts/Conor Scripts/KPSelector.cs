@@ -22,6 +22,9 @@ public class KPSelector : MonoBehaviour
 
     [SerializeField]
     private Camera hitCamera;
+
+    [SerializeField]
+    private bool _carrignton;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -80,13 +83,13 @@ public class KPSelector : MonoBehaviour
             }
             else
             {
-                KPvalue = 0;
+                KPvalue = (_carrignton && magneticInc > minNorthLatitude - 15 ? 10 : 0);
 
             }
             //Debug.Log(c);
             //Debug.Log(magneticInc);
 
-            KPText.text = (KPvalue > 0 ? "KP Required: " + String.Format("{0:0.##}", KPvalue) : "Aurora unlikely to be seen");
+            KPText.text = (KPvalue == 10 ? "Carrignton Reach!":(KPvalue > 0 ? "KP Required: " + String.Format("{0:0.##}", KPvalue) : "Aurora unlikely to be seen"));
         }
     }
 

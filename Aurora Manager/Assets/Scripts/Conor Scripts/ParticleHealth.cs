@@ -13,7 +13,7 @@ public class ParticleHealth : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        ParticleHitCount = FindAnyObjectByType<KPRotator>().KPIndex;
+        ParticleHitCount = FindAnyObjectByType<KPRotator>().KPIndex*3;
         hitSound = GetComponent<AudioSource>();
     }
 
